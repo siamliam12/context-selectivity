@@ -1,0 +1,36 @@
+frozen files match their fingerprints
+reconstructed set: 3,512 rows, 3,446 variants; figure variants: 5,704
+
+v8_window
+  D5 reference: 49,950 loci, zero raw spread 5,100 (D5 left out 5,100)
+  figure variants used: 5,573 of 5,704
+  reconstructed set: 3,370 of 3,446 variants kept; left out: {'no gene in window': 41, 'genes not expressed': 32, 'no hg38 position': 3}
+
+v8_nearest
+  D5 reference: 49,950 loci, zero raw spread 11,732 (D5 left out 11,732)
+  figure variants used: 4,925 of 5,704
+  reconstructed set: 2,972 of 3,446 variants kept; left out: {'nearest gene not expressed': 471, 'no hg38 position': 3}
+
+v10_window
+  D5 reference: 49,950 loci, zero raw spread 5,256 (D5 left out 5,256)
+  figure variants used: 5,569 of 5,704
+  reconstructed set: 3,368 of 3,446 variants kept; left out: {'no gene in window': 41, 'genes not expressed': 34, 'no hg38 position': 3}
+
+reconstructed-set rows left out, per trait
+                 rows  v8_window  v8_nearest  v10_window
+label                                                   
+Age at Menarche    97          5          11           5
+BMD               424         10          86          13
+Balding           171         13          36          13
+Cholesterol       103          2           6           1
+Chronotype         27          0           1           0
+Diastolic BP      148          2          19           2
+Eczema             92          1          14           1
+FEV:FVC           215          7          26           7
+FVC                59          1          10           1
+HLSRC             192          0          18           0
+Hair pigment      135          8          28           8
+Height            889         18         116          18
+MC                346          7          43           7
+MCH               270          0          29           0
+MPV               344          4          40           4

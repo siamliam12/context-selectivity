@@ -1,0 +1,136 @@
+variant,reason
+16:46397037:T:G,no hg38 position
+16:46398828:T:A,no hg38 position
+1:146760020:G:A,no hg38 position
+7:130419069:C:T,no hg38 position
+9:136154304:C:T,no hg38 position
+1:55932615:G:C,genes not expressed
+20:39179975:A:G,no gene in window
+21:16582880:G:T,no gene in window
+1:82915768:T:TTATC,no gene in window
+6:22471152:G:A,no gene in window
+9:38200670:T:C,genes not expressed
+9:91392555:T:G,genes not expressed
+9:91408132:A:G,genes not expressed
+2:227286963:T:A,no gene in window
+2:227291415:A:C,no gene in window
+5:46231754:C:T,no gene in window
+8:129986110:G:A,genes not expressed
+9:91392686:TTC:T,genes not expressed
+9:91460248:C:T,no gene in window
+9:91472127:G:A,no gene in window
+10:89862953:T:A,genes not expressed
+21:16583936:T:G,no gene in window
+1:142586378:G:T,no gene in window
+1:142705587:C:T,no gene in window
+1:142712954:T:C,no gene in window
+1:163857031:C:T,genes not expressed
+4:13175970:A:T,no gene in window
+5:163339401:G:A,genes not expressed
+6:81662206:C:T,no gene in window
+9:13810811:C:G,no gene in window
+10:54412481:C:A,genes not expressed
+10:54413909:A:G,genes not expressed
+10:54425113:G:A,genes not expressed
+12:29089874:T:C,genes not expressed
+13:22977789:T:C,no gene in window
+13:22979247:A:G,no gene in window
+13:74702540:CA:C,no gene in window
+15:70493432:C:T,genes not expressed
+16:51905955:CT:C,no gene in window
+16:51906018:C:T,no gene in window
+17:69311953:T:C,genes not expressed
+17:69334502:C:CT,genes not expressed
+19:54599861:T:C,no gene in window
+20:7636261:G:GT,genes not expressed
+2:68165380:G:A,genes not expressed
+4:107536968:A:G,no gene in window
+6:8983242:G:A,no gene in window
+6:9020424:A:G,no gene in window
+6:9489952:C:T,no gene in window
+6:9490325:G:A,no gene in window
+6:44647374:C:T,no gene in window
+6:45741255:C:T,no gene in window
+6:45747874:A:C,no gene in window
+6:85726680:C:T,genes not expressed
+6:85733680:G:T,genes not expressed
+6:106247561:CCTG:C,no gene in window
+6:170365185:G:A,no gene in window
+7:85150605:G:A,genes not expressed
+8:129890188:T:C,genes not expressed
+13:79725468:A:C,genes not expressed
+15:69984593:C:T,genes not expressed
+17:12264477:T:G,no gene in window
+18:23075023:T:A,no gene in window
+20:55434683:C:T,genes not expressed
+20:55435053:C:T,genes not expressed
+20:55437711:A:G,genes not expressed
+20:55440486:G:A,genes not expressed
+20:55441530:C:T,genes not expressed
+1:75417146:G:C,genes not expressed
+1:88609679:A:G,no gene in window
+1:143130420:G:A,no gene in window
+1:218891394:A:G,no gene in window
+2:92315543:A:T,genes not expressed
+2:156609385:G:A,no gene in window
+2:199995046:G:T,genes not expressed
+2:227304650:C:T,no gene in window
+2:227342751:AT:A,no gene in window
+2:227356771:C:T,no gene in window
+3:25110415:T:A,genes not expressed
+4:12743217:T:G,no gene in window
+4:12747831:C:T,no gene in window
+4:12965756:A:AC,genes not expressed
+6:106348578:T:C,genes not expressed
+7:15126128:A:G,genes not expressed
+9:83374137:C:G,genes not expressed
+10:48573416:C:T,no gene in window
+11:95351914:G:C,genes not expressed
+13:73848463:G:A,genes not expressed
+17:63341664:A:G,no gene in window
+20:6934897:T:C,no gene in window
+21:16556367:C:T,no gene in window
+2:227192443:G:T,no gene in window
+8:122410520:AAAAC:A,genes not expressed
+9:8208277:T:A,no gene in window
+13:59919648:C:T,genes not expressed
+13:73825919:A:G,genes not expressed
+2:122769396:A:C,no gene in window
+4:24026481:A:G,no gene in window
+4:24027226:C:A,no gene in window
+5:50524338:G:A,genes not expressed
+5:116519264:C:T,no gene in window
+7:25889153:G:A,no gene in window
+9:13591745:G:C,no gene in window
+9:91424602:GCTGTGCCCAGA:G,genes not expressed
+10:123081099:T:C,genes not expressed
+10:123135435:C:G,genes not expressed
+11:13162163:T:C,genes not expressed
+17:69368168:T:C,genes not expressed
+17:69373257:T:C,genes not expressed
+17:69434998:C:A,no gene in window
+1:218855029:G:C,no gene in window
+5:12017915:AC:A,no gene in window
+16:79438624:C:T,no gene in window
+5:12215000:A:G,genes not expressed
+9:13750080:A:G,no gene in window
+9:13751379:G:A,no gene in window
+18:38018996:A:G,no gene in window
+18:38152835:C:T,no gene in window
+2:222054233:C:A,genes not expressed
+2:222078384:C:A,genes not expressed
+2:222085393:C:T,genes not expressed
+2:222160745:C:T,no gene in window
+3:66789001:A:G,no gene in window
+3:66789159:CA:C,no gene in window
+6:45754081:C:T,no gene in window
+6:106280839:C:T,genes not expressed
+20:39154095:A:G,no gene in window
+20:39176878:T:C,no gene in window
+4:45179883:C:T,no gene in window
+5:165940689:G:C,no gene in window
+6:8202172:T:C,no gene in window
+7:41467946:A:G,no gene in window
+7:41471483:GC:G,no gene in window
+8:78111145:G:A,no gene in window
+14:97762649:CTAAT:C,no gene in window
