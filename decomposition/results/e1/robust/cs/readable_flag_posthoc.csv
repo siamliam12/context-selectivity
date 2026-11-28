@@ -1,0 +1,46 @@
+run,trait,units,reading,self_low,luck_high,readable
+v8_window,Age at Menarche,68,little,0.292,0.319,False
+v8_window,BMD,244,little,0.771,0.567,True
+v8_window,Balding,101,little,0.753,0.527,True
+v8_window,Cholesterol,66,essentially all,0.875,0.482,True
+v8_window,Chronotype,20,little,-0.042,0.442,False
+v8_window,Diastolic BP,96,little,0.52,0.657,False
+v8_window,Eczema,51,little,0.637,0.679,False
+v8_window,FEV:FVC,145,little,0.687,0.643,True
+v8_window,FVC,41,little,-0.229,0.564,False
+v8_window,HLSRC,136,little,0.501,0.614,False
+v8_window,Hair pigment,86,little,0.622,0.586,True
+v8_window,Height,439,little,0.744,0.65,True
+v8_window,MC,195,little,0.908,0.684,True
+v8_window,MCH,167,little,0.716,0.677,True
+v8_window,MPV,189,little,0.71,0.735,False
+v8_nearest,Age at Menarche,68,little,0.292,0.521,False
+v8_nearest,BMD,244,little,0.771,0.678,True
+v8_nearest,Balding,101,little,0.753,0.675,True
+v8_nearest,Cholesterol,66,essentially all,0.875,0.505,True
+v8_nearest,Chronotype,20,little,-0.042,0.42,False
+v8_nearest,Diastolic BP,96,little,0.52,0.664,False
+v8_nearest,Eczema,51,little,0.637,0.685,False
+v8_nearest,FEV:FVC,145,little,0.687,0.681,True
+v8_nearest,FVC,41,little,-0.229,0.71,False
+v8_nearest,HLSRC,136,little,0.501,0.764,False
+v8_nearest,Hair pigment,86,little,0.622,0.743,False
+v8_nearest,Height,439,little,0.744,0.787,False
+v8_nearest,MC,195,little,0.908,0.794,True
+v8_nearest,MCH,167,little,0.716,0.76,False
+v8_nearest,MPV,189,little,0.71,0.799,False
+v10_window,Age at Menarche,68,little,0.292,0.328,False
+v10_window,BMD,244,little,0.771,0.575,True
+v10_window,Balding,101,little,0.753,0.543,True
+v10_window,Cholesterol,66,essentially all,0.875,0.486,True
+v10_window,Chronotype,20,little,-0.042,0.456,False
+v10_window,Diastolic BP,96,little,0.52,0.667,False
+v10_window,Eczema,51,little,0.637,0.687,False
+v10_window,FEV:FVC,145,little,0.687,0.656,True
+v10_window,FVC,41,little,-0.229,0.572,False
+v10_window,HLSRC,136,little,0.501,0.618,False
+v10_window,Hair pigment,86,little,0.622,0.592,True
+v10_window,Height,439,little,0.744,0.651,True
+v10_window,MC,195,part,0.908,0.698,True
+v10_window,MCH,167,little,0.716,0.675,True
+v10_window,MPV,189,little,0.71,0.737,False

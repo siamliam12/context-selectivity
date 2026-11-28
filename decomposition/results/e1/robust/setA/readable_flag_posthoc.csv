@@ -1,0 +1,46 @@
+run,trait,units,reading,self_low,luck_high,readable
+v8_window,Age at Menarche,94,little,0.252,0.271,False
+v8_window,BMD,254,little,0.688,0.576,True
+v8_window,Balding,148,little,0.688,0.419,True
+v8_window,Cholesterol,102,part,0.915,0.445,True
+v8_window,Chronotype,49,little,0.036,0.417,False
+v8_window,Diastolic BP,124,little,0.694,0.627,True
+v8_window,Eczema,81,little,0.719,0.662,True
+v8_window,FEV:FVC,167,little,0.653,0.589,True
+v8_window,FVC,89,little,-0.225,0.384,False
+v8_window,HLSRC,186,little,0.605,0.627,False
+v8_window,Hair pigment,92,little,0.145,0.414,False
+v8_window,Height,473,little,0.687,0.597,True
+v8_window,MC,218,part,0.931,0.658,True
+v8_window,MCH,178,little,0.779,0.572,True
+v8_window,MPV,217,little,0.766,0.653,True
+v8_nearest,Age at Menarche,94,little,0.252,0.45,False
+v8_nearest,BMD,254,little,0.688,0.61,True
+v8_nearest,Balding,148,little,0.688,0.575,True
+v8_nearest,Cholesterol,102,little,0.915,0.542,True
+v8_nearest,Chronotype,49,little,0.036,0.579,False
+v8_nearest,Diastolic BP,124,little,0.694,0.599,True
+v8_nearest,Eczema,81,little,0.719,0.682,True
+v8_nearest,FEV:FVC,167,little,0.653,0.58,True
+v8_nearest,FVC,89,little,-0.225,0.521,False
+v8_nearest,HLSRC,186,little,0.605,0.739,False
+v8_nearest,Hair pigment,92,little,0.145,0.515,False
+v8_nearest,Height,473,little,0.687,0.623,True
+v8_nearest,MC,218,little,0.931,0.748,True
+v8_nearest,MCH,178,little,0.779,0.701,True
+v8_nearest,MPV,217,little,0.766,0.729,True
+v10_window,Age at Menarche,94,little,0.252,0.275,False
+v10_window,BMD,254,little,0.688,0.581,True
+v10_window,Balding,148,little,0.688,0.431,True
+v10_window,Cholesterol,102,part,0.915,0.43,True
+v10_window,Chronotype,49,little,0.036,0.407,False
+v10_window,Diastolic BP,124,little,0.694,0.643,True
+v10_window,Eczema,81,little,0.719,0.66,True
+v10_window,FEV:FVC,167,little,0.653,0.587,True
+v10_window,FVC,89,little,-0.225,0.395,False
+v10_window,HLSRC,186,little,0.605,0.632,False
+v10_window,Hair pigment,92,little,0.145,0.407,False
+v10_window,Height,473,little,0.687,0.6,True
+v10_window,MC,218,part,0.931,0.661,True
+v10_window,MCH,178,little,0.779,0.573,True
+v10_window,MPV,217,little,0.766,0.67,True

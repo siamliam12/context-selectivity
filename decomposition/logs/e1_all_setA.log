@@ -1,0 +1,86 @@
+version setA: 3,230 rows, 2,472 units, 1,000 splits; output decomposition/results/e1/robust/setA/
+
+READINGS (v8 window): profile correlation, median [95% interval]
+                 units  units_no_ref                main_r               luck_r              self_r reading  position             main_r_SB
+trait                                                                                                                                      
+Age at Menarche     94             1    0.30 [-0.06, 0.59]  -0.23 [-0.62, 0.27]   0.62 [0.25, 0.83]  little      0.62    0.46 [-0.12, 0.74]
+BMD                254             8     0.44 [0.19, 0.66]   0.23 [-0.21, 0.58]   0.85 [0.69, 0.94]  little      0.34     0.62 [0.32, 0.79]
+Balding            148             9    0.13 [-0.21, 0.48]  -0.00 [-0.44, 0.42]   0.87 [0.69, 0.95]  little      0.16    0.24 [-0.54, 0.65]
+Cholesterol        102             3     0.83 [0.61, 0.91]  -0.07 [-0.53, 0.45]   0.96 [0.91, 0.98]    part      0.87     0.91 [0.76, 0.96]
+Chronotype          49             4    0.22 [-0.13, 0.61]  -0.09 [-0.54, 0.42]   0.49 [0.04, 0.76]  little      0.54    0.36 [-0.29, 0.76]
+Diastolic BP       124             1     0.71 [0.49, 0.85]   0.19 [-0.33, 0.63]   0.85 [0.69, 0.94]  little      0.78     0.83 [0.66, 0.92]
+Eczema              81             1     0.75 [0.53, 0.87]   0.22 [-0.31, 0.66]   0.87 [0.72, 0.94]  little      0.81     0.85 [0.70, 0.93]
+FEV:FVC            167             7     0.51 [0.20, 0.74]   0.18 [-0.36, 0.59]   0.83 [0.65, 0.92]  little      0.51     0.68 [0.34, 0.85]
+FVC                 89             1  -0.45 [-0.69, -0.08]  -0.14 [-0.58, 0.38]  0.28 [-0.22, 0.64]  little     -0.75  -1.64 [-4.37, -0.18]
+HLSRC              186             0     0.39 [0.01, 0.66]   0.19 [-0.37, 0.63]   0.80 [0.60, 0.92]  little      0.32     0.56 [0.01, 0.80]
+Hair pigment        92             3    0.07 [-0.27, 0.40]   0.03 [-0.37, 0.41]   0.58 [0.14, 0.81]  little      0.06    0.13 [-0.75, 0.57]
+Height             473             5     0.42 [0.18, 0.65]   0.31 [-0.02, 0.60]   0.85 [0.69, 0.94]  little      0.21     0.59 [0.30, 0.79]
+MC                 218             1     0.81 [0.68, 0.89]   0.33 [-0.09, 0.66]   0.97 [0.93, 0.99]    part      0.75     0.89 [0.81, 0.94]
+MCH                178             0     0.55 [0.25, 0.76]   0.07 [-0.46, 0.57]   0.90 [0.78, 0.96]  little      0.58     0.71 [0.40, 0.86]
+MPV                217             2     0.43 [0.14, 0.65]   0.28 [-0.19, 0.65]   0.89 [0.77, 0.95]  little      0.25     0.60 [0.25, 0.79]
+
+readings in all runs
+run             v8_window v8_nearest v10_window
+trait                                          
+Age at Menarche    little     little     little
+BMD                little     little     little
+Balding            little     little     little
+Cholesterol          part     little       part
+Chronotype         little     little     little
+Diastolic BP       little     little     little
+Eczema             little     little     little
+FEV:FVC            little     little     little
+FVC                little     little     little
+HLSRC              little     little     little
+Hair pigment       little     little     little
+Height             little     little     little
+MC                   part     little       part
+MCH                little     little     little
+MPV                little     little     little
+overall v8_window: {'little': 13, 'part': 2}
+overall v8_nearest: {'little': 15}
+overall v10_window: {'little': 13, 'part': 2}
+
+published-style values [2.56, 1.31, 1.7, 0.8] (main reconstruction: [2.41, 1.06, 1.5, 0.56])
+v8_window: author pairs above 0.5 in the reference-only table: 3 of 6 (chance 0.16)
+v8_nearest: author pairs above 0.5 in the reference-only table: 4 of 6 (chance 0.26)
+v10_window: author pairs above 0.5 in the reference-only table: 3 of 6 (chance 0.16)
+                pair  ref_z  ref_above_0.5  pub_z  share_of_trait_groups_labelled
+ Cholesterol - liver   1.24           True   2.56                           0.032
+   MCH - bone_marrow   0.42          False   1.31                           0.000
+ HLSRC - bone_marrow   0.10          False   0.83                           0.000
+          MC - blood   0.73           True   1.70                           0.065
+         MC - spleen   0.54           True   0.88                           0.065
+Diastolic BP - heart   0.39          False   0.80                           0.000
+v8_window: readable 10 of 15 (BMD, Balding, Cholesterol, Diastolic BP, Eczema, FEV:FVC, Height, MC, MCH, MPV); readings among readable: {'little': 8, 'part': 2}
+v8_nearest: readable 10 of 15 (BMD, Balding, Cholesterol, Diastolic BP, Eczema, FEV:FVC, Height, MC, MCH, MPV); readings among readable: {'little': 10}
+v10_window: readable 10 of 15 (BMD, Balding, Cholesterol, Diastolic BP, Eczema, FEV:FVC, Height, MC, MCH, MPV); readings among readable: {'little': 8, 'part': 2}
+v8_window: significant cells 21 of 465
+v8_nearest: significant cells 25 of 465
+v10_window: significant cells 23 of 465
+
+significant cells (v8 window)
+          label           group  trait_z      p      q
+Age at Menarche       pituitary   0.5566 0.0001 0.0046
+Age at Menarche           brain   0.1619 0.0003 0.0116
+        Balding    blood_vessel   0.2639 0.0006 0.0174
+    Cholesterol           liver   1.2393 0.0001 0.0046
+     Chronotype           brain   0.7982 0.0001 0.0046
+     Chronotype       pituitary   0.6532 0.0001 0.0046
+   Diastolic BP           heart   0.3903 0.0001 0.0046
+         Eczema           blood   0.7537 0.0003 0.0116
+         Eczema          spleen   0.4316 0.0015 0.0367
+         Eczema small_intestine   0.3565 0.0007 0.0191
+        FEV:FVC    blood_vessel   0.2999 0.0001 0.0046
+         Height    cervix_uteri   0.1476 0.0015 0.0367
+         Height          uterus   0.1459 0.0018 0.0399
+         Height           nerve   0.1189 0.0006 0.0174
+             MC           blood   0.7324 0.0001 0.0046
+             MC          spleen   0.5356 0.0001 0.0046
+             MC            lung   0.2679 0.0001 0.0046
+             MC small_intestine   0.2585 0.0001 0.0046
+            MCH        pancreas   0.3855 0.0004 0.0143
+            MPV           blood   0.4390 0.0018 0.0399
+            MPV          spleen   0.3281 0.0005 0.0166
+v8 window significant cells also significant in v8_nearest: 17 of 21
+v8 window significant cells also significant in v10_window: 21 of 21
