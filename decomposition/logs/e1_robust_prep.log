@@ -1,0 +1,14 @@
+frozen files match their fingerprints
+helper reproduces D4: 2,044 units, 1,000 splits identical
+
+set A: 3,230 rows, 3,160 variants, 2,472 units; outside every block 0
+  variants also in the reconstructed set: 2,191 rows; units shared with the main run: 1,723
+  variants with expression data (v8 window): 3,091 of 3,160
+  units per trait: {'Age at Menarche': 94, 'BMD': 254, 'Balding': 148, 'Cholesterol': 102, 'Chronotype': 49, 'Diastolic BP': 124, 'Eczema': 81, 'FEV:FVC': 167, 'FVC': 89, 'HLSRC': 186, 'Hair pigment': 92, 'Height': 473, 'MC': 218, 'MCH': 178, 'MPV': 217}
+  saved decomposition/results/e1/robust/splits_setA.parquet: 2,472,000 rows
+
+per credible set: cs_sniff examples ['chr1:54000001-57000001:6', 'chr1:54000001-57000001:2', 'chr1:54000001-57000001:4']
+  credible sets (trait + cs_sniff): 2,638; on more than one chromosome: 0
+  crossing an LD block boundary: 0 credible sets, 0 rows
+  pieces (trait + cs_sniff + unit): 2,638
+  credible sets per trait: {'Age at Menarche': 73, 'BMD': 320, 'Balding': 124, 'Cholesterol': 84, 'Chronotype': 21, 'Diastolic BP': 109, 'Eczema': 62, 'FEV:FVC': 165, 'FVC': 45, 'HLSRC': 161, 'Hair pigment': 101, 'Height': 669, 'MC': 249, 'MCH': 204, 'MPV': 251}
