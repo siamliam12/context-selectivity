@@ -1,0 +1,7 @@
+pair,main,setA,cs,all_three,z_main,z_setA,z_cs
+Cholesterol - liver,True,True,True,True,1.24,1.24,1.18
+Diastolic BP - heart,False,False,False,False,0.35,0.39,0.25
+HLSRC - bone_marrow,False,False,False,False,0.14,0.1,0.08
+MC - blood,True,True,True,True,0.7,0.73,0.75
+MC - spleen,True,True,True,True,0.52,0.54,0.56
+MCH - bone_marrow,True,False,True,False,0.54,0.42,0.51

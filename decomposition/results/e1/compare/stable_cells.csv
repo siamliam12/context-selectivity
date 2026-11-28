@@ -1,0 +1,16 @@
+label,group,main,setA,cs,also_all_runs
+Age at Menarche,brain,0.406,0.162,0.412,True
+Age at Menarche,pituitary,0.483,0.557,0.418,False
+Cholesterol,liver,1.243,1.239,1.18,True
+Chronotype,pituitary,0.895,0.653,0.8,True
+Diastolic BP,heart,0.352,0.39,0.249,False
+FEV:FVC,blood_vessel,0.313,0.3,0.333,True
+Height,cervix_uteri,0.17,0.148,0.178,True
+Height,nerve,0.157,0.119,0.138,False
+Height,uterus,0.166,0.146,0.17,True
+MC,blood,0.697,0.732,0.749,True
+MC,lung,0.277,0.268,0.304,True
+MC,small_intestine,0.251,0.259,0.249,True
+MC,spleen,0.522,0.536,0.561,True
+MCH,pancreas,0.286,0.385,0.254,False
+MPV,spleen,0.309,0.328,0.315,False
