@@ -1,0 +1,28 @@
+2,044 units, 15 traits
+v8_window: matches E1.1 (largest difference 2.8e-16); significant cells 19 of 465
+v8_nearest: matches E1.1 (largest difference 4.4e-16); significant cells 17 of 465
+v10_window: matches E1.1 (largest difference 4.4e-16); significant cells 19 of 465
+
+significant cells, main run (v8 window)
+          label           group  trait_z      p      q
+Age at Menarche   adrenal_gland   0.5108 0.0004 0.0124
+Age at Menarche       pituitary   0.4830 0.0001 0.0058
+Age at Menarche           brain   0.4063 0.0001 0.0058
+    Cholesterol           liver   1.2431 0.0001 0.0058
+     Chronotype       pituitary   0.8948 0.0001 0.0058
+   Diastolic BP           heart   0.3519 0.0002 0.0085
+        FEV:FVC    blood_vessel   0.3129 0.0004 0.0124
+         Height    cervix_uteri   0.1699 0.0013 0.0336
+         Height          uterus   0.1656 0.0015 0.0367
+         Height           nerve   0.1575 0.0001 0.0058
+         Height    blood_vessel   0.1494 0.0008 0.0232
+             MC           blood   0.6973 0.0001 0.0058
+             MC          spleen   0.5224 0.0001 0.0058
+             MC            lung   0.2767 0.0001 0.0058
+             MC small_intestine   0.2507 0.0002 0.0085
+            MCH           blood   0.5660 0.0004 0.0124
+            MCH     bone_marrow   0.5366 0.0002 0.0085
+            MCH        pancreas   0.2856 0.0003 0.0116
+            MPV          spleen   0.3087 0.0011 0.0301
+main-run significant cells also significant in v8_nearest: 12 of 19
+main-run significant cells also significant in v10_window: 19 of 19

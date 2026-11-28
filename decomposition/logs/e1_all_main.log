@@ -1,0 +1,85 @@
+version main: 3,512 rows, 2,044 units, 1,000 splits; output decomposition/results/e1/
+self-agreement matches D4
+
+READINGS (v8 window): profile correlation, median [95% interval]
+                 units  units_no_ref               main_r               luck_r              self_r          reading  position            main_r_SB
+trait                                                                                                                                             
+Age at Menarche     68             4   0.35 [-0.00, 0.65]  -0.16 [-0.58, 0.38]   0.67 [0.30, 0.86]           little      0.61   0.51 [-0.01, 0.79]
+BMD                244             5    0.45 [0.16, 0.69]   0.30 [-0.10, 0.60]   0.91 [0.79, 0.96]           little      0.25    0.62 [0.28, 0.82]
+Balding            101             9   0.08 [-0.25, 0.43]   0.11 [-0.38, 0.53]   0.88 [0.71, 0.95]           little     -0.05   0.15 [-0.68, 0.60]
+Cholesterol         66             2    0.79 [0.50, 0.91]  -0.04 [-0.51, 0.48]   0.94 [0.86, 0.97]  essentially all      0.85    0.88 [0.67, 0.95]
+Chronotype          20             0   0.31 [-0.08, 0.65]  -0.11 [-0.60, 0.46]  0.35 [-0.07, 0.71]           little      0.91   0.47 [-0.17, 0.79]
+Diastolic BP        96             2    0.65 [0.34, 0.83]   0.26 [-0.29, 0.68]   0.77 [0.54, 0.90]           little      0.76    0.79 [0.51, 0.91]
+Eczema              51             0    0.58 [0.33, 0.77]   0.22 [-0.31, 0.69]   0.80 [0.55, 0.92]           little      0.63    0.74 [0.50, 0.87]
+FEV:FVC            145             5    0.48 [0.19, 0.73]   0.28 [-0.21, 0.66]   0.86 [0.70, 0.95]           little      0.35    0.65 [0.31, 0.84]
+FVC                 41             0  -0.14 [-0.59, 0.41]   0.04 [-0.50, 0.58]  0.34 [-0.28, 0.70]           little     -0.58  -0.33 [-2.85, 0.58]
+HLSRC              136             0    0.45 [0.02, 0.72]   0.12 [-0.43, 0.59]   0.73 [0.49, 0.87]           little      0.54    0.62 [0.03, 0.83]
+Hair pigment        86             3  -0.04 [-0.38, 0.34]   0.16 [-0.35, 0.58]   0.79 [0.57, 0.92]           little     -0.32  -0.09 [-1.22, 0.51]
+Height             439             8    0.43 [0.20, 0.66]    0.45 [0.13, 0.68]   0.91 [0.79, 0.96]           little     -0.03    0.60 [0.34, 0.79]
+MC                 195             2    0.79 [0.63, 0.88]   0.37 [-0.05, 0.69]   0.96 [0.90, 0.98]           little      0.72    0.88 [0.77, 0.94]
+MCH                167             0    0.66 [0.42, 0.83]   0.19 [-0.34, 0.69]   0.87 [0.72, 0.94]           little      0.70    0.80 [0.60, 0.91]
+MPV                189             3    0.52 [0.23, 0.76]   0.39 [-0.07, 0.72]   0.85 [0.70, 0.94]           little      0.27    0.68 [0.37, 0.86]
+
+readings in all runs
+run                    v8_window       v8_nearest       v10_window
+trait                                                             
+Age at Menarche           little           little           little
+BMD                       little           little           little
+Balding                   little           little           little
+Cholesterol      essentially all  essentially all  essentially all
+Chronotype                little           little           little
+Diastolic BP              little           little           little
+Eczema                    little           little           little
+FEV:FVC                   little           little           little
+FVC                       little           little           little
+HLSRC                     little           little           little
+Hair pigment              little           little           little
+Height                    little           little           little
+MC                        little           little           little
+MCH                       little           little           little
+MPV                       little           little           little
+overall v8_window: {'little': 14, 'essentially all': 1}
+overall v8_nearest: {'little': 14, 'essentially all': 1}
+overall v10_window: {'little': 14, 'essentially all': 1}
+
+published-style values [2.41, 1.06, 1.5, 0.56] (main reconstruction: [2.41, 1.06, 1.5, 0.56])
+v8_window: author pairs above 0.5 in the reference-only table: 4 of 6 (chance 0.26)
+v8_nearest: author pairs above 0.5 in the reference-only table: 4 of 6 (chance 0.26)
+v10_window: author pairs above 0.5 in the reference-only table: 4 of 6 (chance 0.26)
+                pair  ref_z  ref_above_0.5  pub_z  share_of_trait_groups_labelled
+ Cholesterol - liver   1.24           True   2.41                           0.032
+   MCH - bone_marrow   0.54           True   1.06                           0.065
+ HLSRC - bone_marrow   0.14          False   0.78                           0.032
+          MC - blood   0.70           True   1.50                           0.065
+         MC - spleen   0.52           True   0.67                           0.065
+Diastolic BP - heart   0.35          False   0.56                           0.000
+v8_window: readable 7 of 15 (BMD, Balding, Cholesterol, FEV:FVC, Height, MC, MCH); readings among readable: {'little': 6, 'essentially all': 1}
+v8_nearest: readable 5 of 15 (BMD, Balding, Cholesterol, FEV:FVC, MC); readings among readable: {'little': 4, 'essentially all': 1}
+v10_window: readable 7 of 15 (BMD, Balding, Cholesterol, FEV:FVC, Height, MC, MCH); readings among readable: {'little': 6, 'essentially all': 1}
+v8_window: significant cells 19 of 465
+v8_nearest: significant cells 17 of 465
+v10_window: significant cells 19 of 465
+
+significant cells (v8 window)
+          label           group  trait_z      p      q
+Age at Menarche   adrenal_gland   0.5108 0.0004 0.0124
+Age at Menarche       pituitary   0.4830 0.0001 0.0058
+Age at Menarche           brain   0.4063 0.0001 0.0058
+    Cholesterol           liver   1.2431 0.0001 0.0058
+     Chronotype       pituitary   0.8948 0.0001 0.0058
+   Diastolic BP           heart   0.3519 0.0002 0.0085
+        FEV:FVC    blood_vessel   0.3129 0.0004 0.0124
+         Height    cervix_uteri   0.1699 0.0013 0.0336
+         Height          uterus   0.1656 0.0015 0.0367
+         Height           nerve   0.1575 0.0001 0.0058
+         Height    blood_vessel   0.1494 0.0008 0.0232
+             MC           blood   0.6973 0.0001 0.0058
+             MC          spleen   0.5224 0.0001 0.0058
+             MC            lung   0.2767 0.0001 0.0058
+             MC small_intestine   0.2507 0.0002 0.0085
+            MCH           blood   0.5660 0.0004 0.0124
+            MCH     bone_marrow   0.5366 0.0002 0.0085
+            MCH        pancreas   0.2856 0.0003 0.0116
+            MPV          spleen   0.3087 0.0011 0.0301
+v8 window significant cells also significant in v8_nearest: 12 of 19
+v8 window significant cells also significant in v10_window: 19 of 19
