@@ -1,0 +1,19 @@
+run,pair,ref_z,ref_above_0.5,pub_z,share_of_trait_groups_labelled
+v8_window,Cholesterol - liver,1.24,True,2.41,0.032
+v8_window,MCH - bone_marrow,0.54,True,1.06,0.065
+v8_window,HLSRC - bone_marrow,0.14,False,0.78,0.032
+v8_window,MC - blood,0.7,True,1.5,0.065
+v8_window,MC - spleen,0.52,True,0.67,0.065
+v8_window,Diastolic BP - heart,0.35,False,0.56,0.0
+v8_nearest,Cholesterol - liver,1.63,True,2.41,0.032
+v8_nearest,MCH - bone_marrow,0.65,True,1.06,0.065
+v8_nearest,HLSRC - bone_marrow,0.29,False,0.78,0.032
+v8_nearest,MC - blood,0.95,True,1.5,0.065
+v8_nearest,MC - spleen,0.75,True,0.67,0.065
+v8_nearest,Diastolic BP - heart,0.23,False,0.56,0.0
+v10_window,Cholesterol - liver,1.26,True,2.41,0.032
+v10_window,MCH - bone_marrow,0.53,True,1.06,0.065
+v10_window,HLSRC - bone_marrow,0.12,False,0.78,0.032
+v10_window,MC - blood,0.72,True,1.5,0.065
+v10_window,MC - spleen,0.53,True,0.67,0.065
+v10_window,Diastolic BP - heart,0.35,False,0.56,0.0

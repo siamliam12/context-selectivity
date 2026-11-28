@@ -1,0 +1,46 @@
+run,trait,ref_labelled,pub_labelled,overlap
+v8_window,Age at Menarche,"adrenal_gland, bone_marrow",brain,0.0
+v8_window,BMD,,,1.0
+v8_window,Balding,,"blood, heart, liver, muscle",0.0
+v8_window,Cholesterol,liver,liver,1.0
+v8_window,Chronotype,pituitary,brain,0.0
+v8_window,Diastolic BP,,heart,0.0
+v8_window,Eczema,blood,"blood, spleen",0.5
+v8_window,FEV:FVC,,heart,0.0
+v8_window,FVC,,liver,0.0
+v8_window,HLSRC,blood,bone_marrow,0.0
+v8_window,Hair pigment,,blood,0.0
+v8_window,Height,,,1.0
+v8_window,MC,"blood, spleen","blood, spleen",1.0
+v8_window,MCH,"blood, bone_marrow",bone_marrow,0.5
+v8_window,MPV,,blood,0.0
+v8_nearest,Age at Menarche,testis,brain,0.0
+v8_nearest,BMD,,,1.0
+v8_nearest,Balding,bone_marrow,"blood, heart, liver, muscle",0.0
+v8_nearest,Cholesterol,liver,liver,1.0
+v8_nearest,Chronotype,pituitary,brain,0.0
+v8_nearest,Diastolic BP,,heart,0.0
+v8_nearest,Eczema,blood,"blood, spleen",0.5
+v8_nearest,FEV:FVC,,heart,0.0
+v8_nearest,FVC,,liver,0.0
+v8_nearest,HLSRC,blood,bone_marrow,0.0
+v8_nearest,Hair pigment,,blood,0.0
+v8_nearest,Height,,,1.0
+v8_nearest,MC,"blood, spleen","blood, spleen",1.0
+v8_nearest,MCH,"blood, bone_marrow",bone_marrow,0.5
+v8_nearest,MPV,blood,blood,1.0
+v10_window,Age at Menarche,bone_marrow,brain,0.0
+v10_window,BMD,,,1.0
+v10_window,Balding,,"blood, heart, liver, muscle",0.0
+v10_window,Cholesterol,liver,liver,1.0
+v10_window,Chronotype,pituitary,brain,0.0
+v10_window,Diastolic BP,,heart,0.0
+v10_window,Eczema,blood,"blood, spleen",0.5
+v10_window,FEV:FVC,,heart,0.0
+v10_window,FVC,,liver,0.0
+v10_window,HLSRC,blood,bone_marrow,0.0
+v10_window,Hair pigment,,blood,0.0
+v10_window,Height,,,1.0
+v10_window,MC,"blood, spleen","blood, spleen",1.0
+v10_window,MCH,"blood, bone_marrow",bone_marrow,0.5
+v10_window,MPV,,blood,0.0

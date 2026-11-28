@@ -1,0 +1,63 @@
+frozen files match their fingerprints
+published-style check: [np.float64(2.41), np.float64(1.06), np.float64(1.5), np.float64(0.56)] (Gate 1 reconstruction: [2.41, 1.06, 1.5, 0.56])
+v8_window: author pairs above 0.5 in the reference-only table: 4 of 6 (chance 0.26)
+v8_nearest: author pairs above 0.5 in the reference-only table: 4 of 6 (chance 0.26)
+v10_window: author pairs above 0.5 in the reference-only table: 4 of 6 (chance 0.26)
+
+author pairs, main run (v8 window)
+                pair  ref_z  ref_above_0.5  pub_z  share_of_trait_groups_labelled
+ Cholesterol - liver   1.24           True   2.41                           0.032
+   MCH - bone_marrow   0.54           True   1.06                           0.065
+ HLSRC - bone_marrow   0.14          False   0.78                           0.032
+          MC - blood   0.70           True   1.50                           0.065
+         MC - spleen   0.52           True   0.67                           0.065
+Diastolic BP - heart   0.35          False   0.56                           0.000
+
+above 0.5, all runs
+run                   v8_window  v8_nearest  v10_window
+pair                                                   
+Cholesterol - liver        True        True        True
+Diastolic BP - heart      False       False       False
+HLSRC - bone_marrow       False       False       False
+MC - blood                 True        True        True
+MC - spleen                True        True        True
+MCH - bone_marrow          True        True        True
+
+full-size overlap, main run (v8 window)
+          trait               ref_labelled                pub_labelled  overlap
+Age at Menarche adrenal_gland, bone_marrow                       brain      0.0
+            BMD                                                             1.0
+        Balding                            blood, heart, liver, muscle      0.0
+    Cholesterol                      liver                       liver      1.0
+     Chronotype                  pituitary                       brain      0.0
+   Diastolic BP                                                  heart      0.0
+         Eczema                      blood               blood, spleen      0.5
+        FEV:FVC                                                  heart      0.0
+            FVC                                                  liver      0.0
+          HLSRC                      blood                 bone_marrow      0.0
+   Hair pigment                                                  blood      0.0
+         Height                                                             1.0
+             MC              blood, spleen               blood, spleen      1.0
+            MCH         blood, bone_marrow                 bone_marrow      0.5
+            MPV                                                  blood      0.0
+
+readable flag (post hoc), main run (v8 window)
+          trait  units         reading  self_low  luck_high  readable
+Age at Menarche     68          little     0.302      0.376     False
+            BMD    244          little     0.793      0.601      True
+        Balding    101          little     0.714      0.529      True
+    Cholesterol     66 essentially all     0.857      0.475      True
+     Chronotype     20          little    -0.074      0.463     False
+   Diastolic BP     96          little     0.544      0.681     False
+         Eczema     51          little     0.550      0.686     False
+        FEV:FVC    145          little     0.704      0.660      True
+            FVC     41          little    -0.275      0.576     False
+          HLSRC    136          little     0.487      0.586     False
+   Hair pigment     86          little     0.567      0.575     False
+         Height    439          little     0.786      0.677      True
+             MC    195          little     0.902      0.692      True
+            MCH    167          little     0.720      0.688      True
+            MPV    189          little     0.695      0.719     False
+v8_window: readable 7 of 15; readings among readable: {'little': 6, 'essentially all': 1}
+v8_nearest: readable 5 of 15; readings among readable: {'little': 4, 'essentially all': 1}
+v10_window: readable 7 of 15; readings among readable: {'little': 6, 'essentially all': 1}
