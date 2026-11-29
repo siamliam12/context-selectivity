@@ -1,0 +1,4 @@
+dtypes: chunk_000 float16, chunk_000_f32 float64; shapes (100, 1, 6144, 89) (100, 1, 6144, 89)
+below the ceiling: largest relative difference 1.14e-01, 99.9th percentile 8.12e-03
+ceiling bins: 9; float32 values there: min 6.591e+04, max 7.564e+04; inf 0
+log(summed coverage + 1), float32 minus float16: largest 0.0279 (locus-track pairs with any capped bin: 2)

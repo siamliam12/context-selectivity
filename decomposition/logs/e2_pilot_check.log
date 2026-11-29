@@ -1,0 +1,4 @@
+REF: 100 loci x 1 shift x 6144 bins x 89 tracks; ids in VCF order; tracks in targets order
+values: min 0, max 6.55e+04; NaN 0; bins at the float16 ceiling 9
+summed coverage per locus and track: median 1842, range 0.2941 to 2.092e+06
+alignment (95 loci with expression): own group r 0.50 vs other groups 0.00; own group is the best match for 15 of 31

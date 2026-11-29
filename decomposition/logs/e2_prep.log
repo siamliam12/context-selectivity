@@ -1,0 +1,8 @@
+frozen files match their fingerprints
+figure variants: hg19 position check passed for 5,704 variants
+D5 sample: hg19 position check passed for 50,000 variants
+E2 loci: hg19 position check passed for 15,704 variants
+loci: 15,704 (figure 5,704, D5 10,000, both 0); input window runs off a chromosome end: 54
+targets match track_map.csv by identifier (columns model_index, target_id)
+targets: 89 rows, e.g. ['GTEX-132QS-2526-SM-62LFJ.1', 'GTEX-1GMR3-0826-SM-9WYT4.1'] ... ['GTEX-12WSB-2426-SM-5EGJC.1', 'GTEX-W5WG-1026-SM-4LMIF.1']; unstranded: True
+158 chunks of up to 100; per GPU: {0: 40, 1: 40, 2: 39, 3: 39}

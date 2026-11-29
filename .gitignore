@@ -64,3 +64,4 @@ Thumbs.db
 **/data/**/*.npz
 **/data/raw/gtex/
 **/data/raw/encode/
+decomposition/data/interim/e2/

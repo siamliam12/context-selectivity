@@ -1,18 +1,21 @@
-# E1, every analysis for one version (Amendment 1 robustness): readings (as E1.2); author pairs,
+# E1/E2, every analysis for one version and source (Amendment 1 robustness): readings (as E1.2); author pairs,
 # full-size overlap and post hoc readable flag (as E1.3); cell-level test (as E1.4).
-# Usage: python decomposition/scripts/e1_all.py main|setA|cs
-# "main" must reproduce the committed E1.2-E1.4 outputs exactly (afterwards git status shows no change).
+# Usage: python decomposition/scripts/e1_all.py main|setA|cs [e1|e2]   (source defaults to e1)
+# Same seeds for every source, so E1 and E2 get identical splits, luck shuffles and cell-test shuffles.
+# "main e1" must reproduce the committed E1 outputs exactly (afterwards git status shows no change).
 import os, sys
 import numpy as np
 import pandas as pd
-from e1_sets import load, RUNS, FZ
+from e1_sets import load, FZ
 
 SET = sys.argv[1]
+SOURCE = sys.argv[2] if len(sys.argv) > 2 else "e1"
 SEED_READ, SEED_CELL, N_SHUF = 20261116 + 6, 20261116 + 9, 10_000
 CHECK = [("Cholesterol", "liver"), ("MCH", "bone_marrow"), ("MC", "blood"), ("Diastolic BP", "heart")]
 pd.set_option("display.width", 250)
 
-pieces, P, REFM, groups, splits, OUT = load(SET)
+pieces, P, REFM, groups, splits, OUT, RUNS = load(SET, SOURCE)
+MAIN = RUNS[0]
 os.makedirs(OUT, exist_ok=True)
 units, traits = sorted(pieces["unit"].unique()), sorted(pieces["label"].unique())
 n_split = splits["split"].nunique()
@@ -33,7 +36,7 @@ for run in RUNS:
     u_has = np.zeros(len(units), bool)
     np.logical_or.at(u_has, u_code, has)
     REF[run] = (R, has, np.bincount(t_of_u[~u_has], minlength=len(traits)))
-print(f"version {SET}: {len(pieces):,} rows, {len(units):,} units, {n_split:,} splits; output {OUT}")
+print(f"version {SET}, source {SOURCE}: {len(pieces):,} rows, {len(units):,} units, {n_split:,} splits; output {OUT}")
 
 def trait_means(M, t, mask):
     S, n = np.zeros((len(traits), M.shape[1])), np.zeros(len(traits))
@@ -114,8 +117,8 @@ sp = pd.concat(out)
 sp.to_csv(OUT + "readings_splits.csv", index=False)
 summ = pd.DataFrame(summ)
 summ.to_csv(OUT + "readings_summary.csv", index=False)
-mr = summ[summ["run"] == "v8_window"].set_index("trait")
-print("\nREADINGS (v8 window): profile correlation, median [95% interval]")
+mr = summ[summ["run"] == MAIN].set_index("trait")
+print(f"\nREADINGS ({MAIN}): profile correlation, median [95% interval]")
 print(mr[["units", "units_no_ref", "main_r", "luck_r", "self_r", "reading", "position", "main_r_SB"]].to_string())
 print("\nreadings in all runs")
 print(summ.pivot(index="trait", columns="run", values="reading")[RUNS].to_string())
@@ -140,7 +143,7 @@ for run in RUNS:
     R, has, _ = REF[run]
     Rdf = pd.DataFrame(trait_means(R, t_row, has), index=traits, columns=groups)
     RT[run] = Rdf
-    if SET == "main":
+    if SET == "main" and SOURCE == "e1":
         saved = pd.read_csv(f"{OUT}table_ref_{run}.csv").pivot(index="label", columns="group", values="trait_z").loc[traits, groups]
         assert np.nanmax(np.abs(saved.to_numpy() - Rdf.to_numpy())) < 1e-10, f"{run}: differs from E1.1"
     else:
@@ -162,7 +165,7 @@ for run in RUNS:
 pairs, ov = pd.DataFrame(pairs), pd.DataFrame(ov)
 pairs.to_csv(OUT + "author_pairs_e1.csv", index=False)
 ov.to_csv(OUT + "fullsize_overlap.csv", index=False)
-print(pairs[pairs["run"] == "v8_window"].drop(columns="run").to_string(index=False))
+print(pairs[pairs["run"] == MAIN].drop(columns="run").to_string(index=False))
 
 flag = []
 for (run, t), d in sp.groupby(["run", "trait"]):
@@ -214,8 +217,8 @@ for run in RUNS:
     print(f"{run}: significant cells {len(sig[run])} of {df.shape[0]}")
 cres = pd.concat(cres, ignore_index=True)
 cres.to_csv(OUT + "cell_test.csv", index=False)
-mc = cres[(cres["run"] == "v8_window") & cres["significant"]].sort_values(["label", "trait_z"], ascending=[True, False])
-print("\nsignificant cells (v8 window)")
+mc = cres[(cres["run"] == MAIN) & cres["significant"]].sort_values(["label", "trait_z"], ascending=[True, False])
+print(f"\nsignificant cells ({MAIN})")
 print(mc[["label", "group", "trait_z", "p", "q"]].round(4).to_string(index=False))
 for run in RUNS[1:]:
-    print(f"v8 window significant cells also significant in {run}: {len(sig['v8_window'] & sig[run])} of {len(sig['v8_window'])}")
+    print(f"{MAIN} significant cells also significant in {run}: {len(sig[MAIN] & sig[run])} of {len(sig[MAIN])}")
