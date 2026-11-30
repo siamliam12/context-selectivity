@@ -1,0 +1,4 @@
+loci read: 15,704 from 158 chunks; non-finite values 0; bins above the float16 ceiling (kept): 26,014
+summed coverage: min 0.01198, median 640.4, max 1.239e+08; zero sums: 0
+figure variants: 5,704 with a profile; zero spread 0; groups 31
+edge loci (window runs off a chromosome end): 54; of them figure loci 32, D5 loci 22
