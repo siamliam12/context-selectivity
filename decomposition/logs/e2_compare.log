@@ -1,0 +1,90 @@
+source e2
+1. overall reading (most common)
+version            main            setA              cs
+run                                                    
+e2       little (12/15)  little (12/15)  little (12/15)
+
+2. per trait (e2)
+version                     main             setA               cs  same_in_all  readable_in  pos_main  pos_setA  pos_cs
+trait                                                                                                                   
+Age at Menarche           little           little           little         True            3      0.51      0.69    0.57
+BMD                       little           little           little         True            3      0.24      0.38    0.24
+Balding                   little           little           little         True            3      0.36      0.34    0.37
+Cholesterol      essentially all  essentially all  essentially all         True            3      0.88      0.88    0.89
+Chronotype                little           little           little         True            0      0.77      0.40    0.94
+Diastolic BP              little           little           little         True            1      0.54      0.72    0.45
+Eczema                    little           little           little         True            0      0.77      0.85    0.82
+FEV:FVC                   little           little           little         True            2      0.50      0.65    0.47
+FVC                       little           little           little         True            0     -0.98     -0.23   -0.76
+HLSRC                     little           little           little         True            3      0.79      0.66    0.76
+Hair pigment              little           little           little         True            2      0.09      0.14    0.17
+Height                    little           little           little         True            3      0.01      0.12   -0.06
+MC                          part             part             part         True            3      0.76      0.81    0.80
+MCH              essentially all  essentially all  essentially all         True            3      0.85      0.84    0.83
+MPV                       little           little           little         True            3      0.38      0.56    0.53
+readable in all three: 9 (Age at Menarche, BMD, Balding, Cholesterol, HLSRC, Height, MC, MCH, MPV); same reading in all three: 9; readings: {'little': 6, 'essentially all': 2, 'part': 1}
+
+3. author pairs above 0.5 (e2)
+version                main   setA     cs  all_three  z_main  z_setA  z_cs
+pair                                                                      
+Cholesterol - liver    True   True   True       True    1.41    1.28  1.40
+Diastolic BP - heart  False  False  False      False    0.15    0.25  0.08
+HLSRC - bone_marrow   False  False  False      False    0.31    0.26  0.26
+MC - blood             True   True   True       True    0.99    1.03  1.06
+MC - spleen           False   True   True      False    0.48    0.54  0.54
+MCH - bone_marrow      True   True   True       True    0.75    0.64  0.72
+count of 6, per run and version
+version  main  setA  cs
+run                    
+e2          3     4   4
+chance
+version  main  setA    cs
+run                      
+e2       0.16  0.19  0.23
+pairs above 0.5 in all three versions (e2): 3 of 6
+
+4. cells significant in all three versions (e2): 36; per version [41, 55, 45]
+version                           main   setA     cs  also_all_runs
+label           group                                              
+Age at Menarche brain            0.402  0.375  0.445           True
+                pituitary        0.417  0.460  0.468           True
+BMD             blood_vessel     0.233  0.201  0.216           True
+Balding         esophagus        0.209  0.167  0.193           True
+                salivary_gland   0.260  0.246  0.282           True
+                skin             0.332  0.322  0.387           True
+Cholesterol     liver            1.411  1.283  1.396           True
+Chronotype      brain            0.665  0.712  0.794           True
+                pituitary        0.672  0.496  0.732           True
+Eczema          small_intestine  0.279  0.265  0.245           True
+                spleen           0.568  0.601  0.550           True
+FEV:FVC         bladder          0.283  0.247  0.276           True
+                breast           0.236  0.213  0.236           True
+                esophagus        0.200  0.176  0.204           True
+                fallopian_tube   0.293  0.296  0.303           True
+                prostate         0.155  0.133  0.168           True
+                vagina           0.254  0.235  0.274           True
+HLSRC           blood            0.580  0.498  0.576           True
+                bone_marrow      0.312  0.262  0.257           True
+                spleen           0.385  0.315  0.397           True
+Hair pigment    salivary_gland   0.264  0.244  0.237           True
+                skin             0.378  0.396  0.358           True
+                vagina           0.297  0.328  0.272           True
+Height          bladder          0.208  0.184  0.195           True
+                cervix_uteri     0.238  0.213  0.235           True
+                fallopian_tube   0.220  0.211  0.216           True
+                ovary            0.174  0.166  0.175           True
+                thyroid          0.092  0.077  0.091           True
+                uterus           0.227  0.221  0.224           True
+                vagina           0.204  0.182  0.196           True
+MC              blood            0.991  1.025  1.057           True
+                lung             0.261  0.268  0.286           True
+                spleen           0.482  0.544  0.541           True
+MCH             bone_marrow      0.752  0.644  0.723           True
+                testis           0.297  0.282  0.281           True
+MPV             blood            0.556  0.589  0.558           True
+{'e2': 36} | in all three versions and all runs: 36
+
+5. POST HOC: published-style labelled cells (above 0.5) that are significant in the reference-only test (e2)
+  main: 12 of 18 (chance about 1.6): Age at Menarche-brain, Balding-muscle, Cholesterol-liver, Chronotype-brain, Diastolic BP-heart, Eczema-spleen, FEV:FVC-heart, HLSRC-bone_marrow, MC-blood, MC-spleen, MCH-bone_marrow, MPV-blood
+  setA: 12 of 15 (chance about 1.8): Age at Menarche-brain, Cholesterol-liver, Chronotype-brain, Diastolic BP-heart, Eczema-blood, Eczema-spleen, HLSRC-bone_marrow, MC-blood, MC-lung, MC-spleen, MCH-bone_marrow, MPV-blood
+  cs: 12 of 19 (chance about 1.8): Age at Menarche-brain, Balding-muscle, Cholesterol-liver, Chronotype-brain, Eczema-spleen, FEV:FVC-heart, HLSRC-bone_marrow, MC-blood, MC-spleen, MCH-bone_marrow, MPV-blood, MPV-bone_marrow

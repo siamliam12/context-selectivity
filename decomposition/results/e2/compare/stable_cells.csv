@@ -1,0 +1,37 @@
+label,group,main,setA,cs,also_all_runs
+Age at Menarche,brain,0.402,0.375,0.445,True
+Age at Menarche,pituitary,0.417,0.46,0.468,True
+BMD,blood_vessel,0.233,0.201,0.216,True
+Balding,esophagus,0.209,0.167,0.193,True
+Balding,salivary_gland,0.26,0.246,0.282,True
+Balding,skin,0.332,0.322,0.387,True
+Cholesterol,liver,1.411,1.283,1.396,True
+Chronotype,brain,0.665,0.712,0.794,True
+Chronotype,pituitary,0.672,0.496,0.732,True
+Eczema,small_intestine,0.279,0.265,0.245,True
+Eczema,spleen,0.568,0.601,0.55,True
+FEV:FVC,bladder,0.283,0.247,0.276,True
+FEV:FVC,breast,0.236,0.213,0.236,True
+FEV:FVC,esophagus,0.2,0.176,0.204,True
+FEV:FVC,fallopian_tube,0.293,0.296,0.303,True
+FEV:FVC,prostate,0.155,0.133,0.168,True
+FEV:FVC,vagina,0.254,0.235,0.274,True
+HLSRC,blood,0.58,0.498,0.576,True
+HLSRC,bone_marrow,0.312,0.262,0.257,True
+HLSRC,spleen,0.385,0.315,0.397,True
+Hair pigment,salivary_gland,0.264,0.244,0.237,True
+Hair pigment,skin,0.378,0.396,0.358,True
+Hair pigment,vagina,0.297,0.328,0.272,True
+Height,bladder,0.208,0.184,0.195,True
+Height,cervix_uteri,0.238,0.213,0.235,True
+Height,fallopian_tube,0.22,0.211,0.216,True
+Height,ovary,0.174,0.166,0.175,True
+Height,thyroid,0.092,0.077,0.091,True
+Height,uterus,0.227,0.221,0.224,True
+Height,vagina,0.204,0.182,0.196,True
+MC,blood,0.991,1.025,1.057,True
+MC,lung,0.261,0.268,0.286,True
+MC,spleen,0.482,0.544,0.541,True
+MCH,bone_marrow,0.752,0.644,0.723,True
+MCH,testis,0.297,0.282,0.281,True
+MPV,blood,0.556,0.589,0.558,True

@@ -1,0 +1,16 @@
+trait,main,setA,cs,same_in_all,readable_in,pos_main,pos_setA,pos_cs
+Age at Menarche,little,little,little,True,3,0.51,0.69,0.57
+BMD,little,little,little,True,3,0.24,0.38,0.24
+Balding,little,little,little,True,3,0.36,0.34,0.37
+Cholesterol,essentially all,essentially all,essentially all,True,3,0.88,0.88,0.89
+Chronotype,little,little,little,True,0,0.77,0.4,0.94
+Diastolic BP,little,little,little,True,1,0.54,0.72,0.45
+Eczema,little,little,little,True,0,0.77,0.85,0.82
+FEV:FVC,little,little,little,True,2,0.5,0.65,0.47
+FVC,little,little,little,True,0,-0.98,-0.23,-0.76
+HLSRC,little,little,little,True,3,0.79,0.66,0.76
+Hair pigment,little,little,little,True,2,0.09,0.14,0.17
+Height,little,little,little,True,3,0.01,0.12,-0.06
+MC,part,part,part,True,3,0.76,0.81,0.8
+MCH,essentially all,essentially all,essentially all,True,3,0.85,0.84,0.83
+MPV,little,little,little,True,3,0.38,0.56,0.53
