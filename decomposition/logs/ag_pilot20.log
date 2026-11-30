@@ -1,0 +1,53 @@
+pinned to AlphaGenome 1, ALL_FOLDS; client 2.0.0
+candidate loci (SNPs, top 10% by Borzoi score size): 4,498
+hg38 letter check with decomposition/data/raw/genome/hg38.fa
+hg38 letter mismatches skipped: 0
+tracks: 54 GTEx + 5 K562; ontology terms requested: 55
+[1/20] 1:100654908:A:T: plain 35.9 s, variant 70.6 s, 596 MB per plain call, 142 tracks
+[2/20] 6:32413051:A:G: plain 38.8 s, variant 77.9 s, 596 MB per plain call, 142 tracks
+[3/20] 4:186582411:C:T: plain 38.4 s, variant 74.5 s, 596 MB per plain call, 142 tracks
+[4/20] 3:197342023:A:G: plain 37.3 s, variant 73.9 s, 596 MB per plain call, 142 tracks
+[5/20] 4:171111930:A:T: plain 31.2 s, variant 61.3 s, 596 MB per plain call, 142 tracks
+[6/20] 15:78424545:T:A: plain 35.0 s, variant 69.7 s, 596 MB per plain call, 142 tracks
+[7/20] 1:43630981:T:C: plain 38.7 s, variant 75.9 s, 596 MB per plain call, 142 tracks
+[8/20] 4:184616172:G:C: plain 35.0 s, variant 76.3 s, 596 MB per plain call, 142 tracks
+[9/20] 2:211228126:T:C: plain 33.4 s, variant 66.2 s, 596 MB per plain call, 142 tracks
+[10/20] 6:89971413:T:A: plain 35.9 s, variant 71.6 s, 596 MB per plain call, 142 tracks
+[11/20] 19:50986092:C:T: plain 38.5 s, variant 76.5 s, 596 MB per plain call, 142 tracks
+[12/20] 6:167368913:A:G: plain 33.9 s, variant 68.1 s, 596 MB per plain call, 142 tracks
+[13/20] 15:81475107:C:G: plain 35.4 s, variant 70.6 s, 596 MB per plain call, 142 tracks
+[14/20] 1:150319892:T:C: plain 41.4 s, variant 82.5 s, 596 MB per plain call, 142 tracks
+[15/20] 10:104211575:C:T: plain 39.8 s, variant 78.6 s, 596 MB per plain call, 142 tracks
+[16/20] 11:86030015:A:G: plain 36.6 s, variant 71.9 s, 596 MB per plain call, 142 tracks
+[17/20] 20:36946885:G:T: plain 36.6 s, variant 71.7 s, 596 MB per plain call, 142 tracks
+[18/20] 6:42972595:C:T: plain 40.0 s, variant 81.0 s, 596 MB per plain call, 142 tracks
+[19/20] 11:66089389:A:G: plain 41.8 s, variant 84.0 s, 596 MB per plain call, 142 tracks
+[20/20] 6:170887229:A:G: plain 22.8 s, variant 46.7 s, 596 MB per plain call, 142 tracks
+
+=== PILOT SUMMARY ===
+loci completed: 20 of 20; errors: 0
+
+locus-track pairs: 2,840; tracks per locus: 142
+gap between call types |S_ref - S_plain|: median 0.0004298, 95th pct 0.002307, max 0.009667
+allele effect          |S_alt - S_ref|  : median 0.0008543, 95th pct 0.007101, max 0.02206
+gap95 / effect95 = 0.325
+correlation S_plain vs S_ref over all pairs: 1.000000
+median across tracks of the between-locus SD of S_plain: 1.98; gap95 / that = 0.001
+
+five largest allele effects:
+          locus                            track  S_plain    S_ref    S_alt        e
+15:81475107:C:G 026|UBERON:0002190 total RNA-seq 8.396837 8.397276 8.419335 0.022059
+15:81475107:C:G 038|UBERON:0010414 total RNA-seq 8.075941 8.076422 8.094323 0.017901
+15:81475107:C:G 018|UBERON:0001323 total RNA-seq 8.233929 8.234313 8.248676 0.014363
+15:81475107:C:G 035|UBERON:0008367 total RNA-seq 7.608894 7.608805 7.622255 0.013450
+15:81475107:C:G 067|UBERON:0002190 total RNA-seq 2.310467 2.310551 2.322726 0.012175
+
+mean time: plain call 36.3 s, variant call 72.5 s; 596 MB per plain call
+projected, one key, one call at a time: 158 h for 15,704 plain calls + 208 h for 3,446 x 3 variant calls = 367 h (15.3 days)
+
+=== RULES ===
+1. at least 90% of loci completed: PASS
+2. call-type gap vs allele effect (<=0.25 pass, <=1.0 marginal): MARGINAL
+3. projected run at most 744 h (31 days): PASS (367 h)
+
+OVERALL: NOT A CLEAN PASS: see the rules above

@@ -1,0 +1,16 @@
+plain interval:    chr22:35677410-36725986:.
+variant REF interval: chr22:35677410-36725986:.
+variant ALT interval: chr22:35677410-36725986:.
+same interval: True
+shapes: (1048576, 2) (1048576, 2) (1048576, 2)
+
+plain vs variant-REF: largest absolute difference 1.25; mean 0.0003723
+plain: max 41.25, mean 0.175
+largest difference / largest plain value: 0.0303
+share of positions that differ at all: 0.1589; differ by more than 1e-4: 0.0516
+largest difference at position index 161,091 (variant is at index 524,288), track 0
+track 0: correlation plain vs variant-REF = 0.99997916
+track 1: correlation plain vs variant-REF = 0.99998497
+
+variant call repeated: REF identical True, ALT identical True
+ALT minus REF: largest change 1.75 at index 161,040; share of positions changed 0.2832
