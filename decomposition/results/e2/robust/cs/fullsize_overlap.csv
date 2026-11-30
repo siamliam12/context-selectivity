@@ -1,0 +1,16 @@
+run,trait,ref_labelled,pub_labelled,overlap
+e2,Age at Menarche,,brain,0.0
+e2,BMD,,,1.0
+e2,Balding,,"blood, heart, liver, muscle",0.0
+e2,Cholesterol,liver,liver,1.0
+e2,Chronotype,"brain, pituitary",brain,0.5
+e2,Diastolic BP,,heart,0.0
+e2,Eczema,"blood, spleen","blood, spleen",1.0
+e2,FEV:FVC,,heart,0.0
+e2,FVC,,liver,0.0
+e2,HLSRC,blood,bone_marrow,0.0
+e2,Hair pigment,,blood,0.0
+e2,Height,,,1.0
+e2,MC,"blood, spleen","blood, spleen",1.0
+e2,MCH,bone_marrow,bone_marrow,1.0
+e2,MPV,blood,"blood, bone_marrow",0.5

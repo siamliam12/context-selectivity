@@ -1,0 +1,16 @@
+run,trait,units,reading,self_low,luck_high,readable
+e2,Age at Menarche,68,little,0.302,0.127,True
+e2,BMD,244,little,0.793,0.603,True
+e2,Balding,101,little,0.714,0.47,True
+e2,Cholesterol,66,essentially all,0.857,0.437,True
+e2,Chronotype,20,little,-0.074,0.525,False
+e2,Diastolic BP,96,little,0.544,0.699,False
+e2,Eczema,51,little,0.55,0.736,False
+e2,FEV:FVC,145,little,0.704,0.678,True
+e2,FVC,41,little,-0.275,0.479,False
+e2,HLSRC,136,little,0.487,0.43,True
+e2,Hair pigment,86,little,0.567,0.539,True
+e2,Height,439,little,0.786,0.647,True
+e2,MC,195,part,0.902,0.65,True
+e2,MCH,167,essentially all,0.72,0.505,True
+e2,MPV,189,little,0.695,0.61,True

@@ -1,0 +1,110 @@
+version setA, source e2: 3,230 rows, 2,472 units, 1,000 splits; output decomposition/results/e2/robust/setA/
+
+READINGS (e2): profile correlation, median [95% interval]
+                 units  units_no_ref               main_r               luck_r              self_r          reading  position            main_r_SB
+trait                                                                                                                                             
+Age at Menarche     94             0   0.33 [-0.05, 0.68]  -0.33 [-0.71, 0.15]   0.62 [0.25, 0.83]           little      0.69   0.50 [-0.10, 0.81]
+BMD                254             0    0.54 [0.29, 0.72]   0.34 [-0.03, 0.62]   0.85 [0.69, 0.94]           little      0.38    0.70 [0.44, 0.84]
+Balding            148             0    0.34 [0.05, 0.58]   0.06 [-0.31, 0.45]   0.87 [0.69, 0.95]           little      0.34    0.51 [0.09, 0.73]
+Cholesterol        102             0    0.84 [0.62, 0.94]  -0.09 [-0.46, 0.39]   0.96 [0.91, 0.98]  essentially all      0.88    0.91 [0.76, 0.97]
+Chronotype          49             0   0.10 [-0.33, 0.62]  -0.15 [-0.63, 0.36]   0.49 [0.04, 0.76]           little      0.40   0.19 [-0.99, 0.76]
+Diastolic BP       124             0    0.68 [0.42, 0.85]   0.25 [-0.35, 0.65]   0.85 [0.69, 0.94]           little      0.72    0.81 [0.59, 0.92]
+Eczema              81             0    0.78 [0.54, 0.91]   0.30 [-0.29, 0.72]   0.87 [0.72, 0.94]           little      0.85    0.88 [0.70, 0.96]
+FEV:FVC            167             0    0.66 [0.42, 0.84]   0.35 [-0.25, 0.70]   0.83 [0.65, 0.92]           little      0.65    0.80 [0.59, 0.91]
+FVC                 89             0  -0.25 [-0.63, 0.31]  -0.15 [-0.58, 0.33]  0.28 [-0.22, 0.64]           little     -0.23  -0.65 [-3.47, 0.47]
+HLSRC              186             0    0.52 [0.24, 0.75]  -0.03 [-0.50, 0.47]   0.80 [0.60, 0.92]           little      0.66    0.68 [0.38, 0.86]
+Hair pigment        92             0   0.23 [-0.12, 0.57]   0.17 [-0.22, 0.54]   0.58 [0.14, 0.81]           little      0.14   0.37 [-0.26, 0.73]
+Height             473             0    0.51 [0.27, 0.71]    0.46 [0.15, 0.68]   0.85 [0.69, 0.94]           little      0.12    0.67 [0.42, 0.83]
+MC                 218             0    0.85 [0.73, 0.92]   0.32 [-0.10, 0.66]   0.97 [0.93, 0.99]             part      0.81    0.92 [0.85, 0.96]
+MCH                178             0    0.73 [0.50, 0.86]  -0.17 [-0.62, 0.37]   0.90 [0.78, 0.96]  essentially all      0.84    0.85 [0.66, 0.92]
+MPV                217             0    0.56 [0.31, 0.75]   0.14 [-0.30, 0.56]   0.89 [0.77, 0.95]           little      0.56    0.72 [0.47, 0.85]
+
+readings in all runs
+run                           e2
+trait                           
+Age at Menarche           little
+BMD                       little
+Balding                   little
+Cholesterol      essentially all
+Chronotype                little
+Diastolic BP              little
+Eczema                    little
+FEV:FVC                   little
+FVC                       little
+HLSRC                     little
+Hair pigment              little
+Height                    little
+MC                          part
+MCH              essentially all
+MPV                       little
+overall e2: {'little': 12, 'essentially all': 2, 'part': 1}
+
+published-style values [2.56, 1.31, 1.7, 0.8] (main reconstruction: [2.41, 1.06, 1.5, 0.56])
+e2: author pairs above 0.5 in the reference-only table: 4 of 6 (chance 0.19)
+                pair  ref_z  ref_above_0.5  pub_z  share_of_trait_groups_labelled
+ Cholesterol - liver   1.28           True   2.56                           0.032
+   MCH - bone_marrow   0.64           True   1.31                           0.032
+ HLSRC - bone_marrow   0.26          False   0.83                           0.000
+          MC - blood   1.03           True   1.70                           0.065
+         MC - spleen   0.54           True   0.88                           0.065
+Diastolic BP - heart   0.25          False   0.80                           0.000
+e2: readable 10 of 15 (Age at Menarche, BMD, Balding, Cholesterol, Diastolic BP, HLSRC, Height, MC, MCH, MPV); readings among readable: {'little': 7, 'essentially all': 2, 'part': 1}
+e2: significant cells 55 of 465
+
+significant cells (e2)
+          label           group  trait_z      p      q
+Age at Menarche       pituitary   0.4601 0.0001 0.0027
+Age at Menarche           brain   0.3751 0.0001 0.0027
+Age at Menarche        pancreas   0.2971 0.0007 0.0102
+            BMD          uterus   0.2551 0.0009 0.0123
+            BMD    blood_vessel   0.2007 0.0031 0.0283
+            BMD           ovary   0.1844 0.0029 0.0275
+        Balding            skin   0.3224 0.0001 0.0027
+        Balding  salivary_gland   0.2459 0.0001 0.0027
+        Balding       esophagus   0.1667 0.0029 0.0275
+    Cholesterol           liver   1.2826 0.0001 0.0027
+    Cholesterol        pancreas   0.2752 0.0015 0.0184
+     Chronotype           brain   0.7119 0.0001 0.0027
+     Chronotype       pituitary   0.4959 0.0001 0.0027
+   Diastolic BP           heart   0.2495 0.0001 0.0027
+         Eczema           blood   0.9168 0.0001 0.0027
+         Eczema          spleen   0.6009 0.0001 0.0027
+         Eczema            lung   0.3759 0.0003 0.0063
+         Eczema small_intestine   0.2646 0.0001 0.0027
+        FEV:FVC  fallopian_tube   0.2957 0.0001 0.0027
+        FEV:FVC          uterus   0.2780 0.0026 0.0263
+        FEV:FVC         bladder   0.2467 0.0003 0.0063
+        FEV:FVC    cervix_uteri   0.2458 0.0056 0.0473
+        FEV:FVC          vagina   0.2352 0.0016 0.0191
+        FEV:FVC          breast   0.2134 0.0001 0.0027
+        FEV:FVC       esophagus   0.1758 0.0006 0.0093
+        FEV:FVC         thyroid   0.1343 0.0022 0.0238
+        FEV:FVC        prostate   0.1335 0.0006 0.0093
+            FVC  fallopian_tube   0.3036 0.0029 0.0275
+            FVC           ovary   0.2997 0.0009 0.0123
+            FVC           nerve   0.2334 0.0026 0.0263
+            FVC         thyroid   0.1831 0.0023 0.0243
+          HLSRC           blood   0.4977 0.0020 0.0227
+          HLSRC          spleen   0.3147 0.0022 0.0238
+          HLSRC     bone_marrow   0.2623 0.0005 0.0093
+   Hair pigment            skin   0.3963 0.0002 0.0049
+   Hair pigment          vagina   0.3282 0.0002 0.0049
+   Hair pigment    cervix_uteri   0.3220 0.0006 0.0093
+   Hair pigment         bladder   0.2558 0.0033 0.0295
+   Hair pigment  salivary_gland   0.2443 0.0005 0.0093
+   Hair pigment        prostate   0.1477 0.0052 0.0448
+         Height          uterus   0.2210 0.0006 0.0093
+         Height    cervix_uteri   0.2134 0.0011 0.0142
+         Height  fallopian_tube   0.2106 0.0014 0.0176
+         Height         bladder   0.1837 0.0020 0.0227
+         Height          vagina   0.1818 0.0004 0.0081
+         Height           ovary   0.1660 0.0006 0.0093
+         Height           nerve   0.1236 0.0030 0.0279
+         Height         thyroid   0.0770 0.0048 0.0421
+             MC           blood   1.0253 0.0001 0.0027
+             MC          spleen   0.5441 0.0001 0.0027
+             MC            lung   0.2682 0.0001 0.0027
+            MCH     bone_marrow   0.6442 0.0001 0.0027
+            MCH          testis   0.2817 0.0011 0.0142
+            MCH   adrenal_gland   0.2206 0.0007 0.0102
+            MPV           blood   0.5889 0.0003 0.0063

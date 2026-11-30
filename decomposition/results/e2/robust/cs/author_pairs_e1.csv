@@ -1,0 +1,7 @@
+run,pair,ref_z,ref_above_0.5,pub_z,share_of_trait_groups_labelled
+e2,Cholesterol - liver,1.4,True,2.5,0.032
+e2,MCH - bone_marrow,0.72,True,1.06,0.032
+e2,HLSRC - bone_marrow,0.26,False,0.77,0.032
+e2,MC - blood,1.06,True,1.53,0.065
+e2,MC - spleen,0.54,True,0.7,0.065
+e2,Diastolic BP - heart,0.08,False,0.59,0.0
