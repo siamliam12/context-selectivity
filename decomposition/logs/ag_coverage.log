@@ -1,0 +1,67 @@
+AlphaGenome GTEx tissues: 54; example values: ['Cells_EBV-transformed_lymphocytes', 'Cells_Cultured_fibroblasts', 'Pituitary', 'Cervix_Endocervix']
+K562 tracks: 5
+
+=== 1. COVERAGE OF OUR 31 GROUPS ===
+          group  subtissues  with_track                      missing
+ adipose_tissue           2           2                             
+  adrenal_gland           1           1                             
+        bladder           1           1                             
+          blood           2           2                             
+   blood_vessel           2           2                             
+    bone_marrow           1           0 Cells_Leukemia_cell_line_CML
+          brain           3           3                             
+         breast           1           1                             
+   cervix_uteri           2           2                             
+          colon           2           2                             
+      esophagus           2           2                             
+ fallopian_tube           1           1                             
+          heart           2           2                             
+         kidney           1           1                             
+          liver           1           1                             
+           lung           1           1                             
+         muscle           1           1                             
+          nerve           1           1                             
+          ovary           1           1                             
+       pancreas           1           1                             
+      pituitary           1           1                             
+       prostate           1           1                             
+ salivary_gland           1           1                             
+           skin           3           3                             
+small_intestine           1           1                             
+         spleen           1           1                             
+        stomach           1           1                             
+         testis           1           1                             
+        thyroid           1           1                             
+         uterus           1           1                             
+         vagina           1           1                             
+
+groups with at least one matching track: 30 of 31
+groups with none: ['bone_marrow']
+AlphaGenome tissues not in our map: ['Kidney_Medulla', 'Artery_Coronary', 'Brain_Caudate_basal_ganglia', 'Brain_Putamen_basal_ganglia', 'Brain_Nucleus_accumbens_basal_ganglia', 'Brain_Hypothalamus', 'Brain_Hippocampus', 'Brain_Cerebellum', 'Brain_Substantia_nigra', 'Esophagus_Muscularis', 'Brain_Spinal_cord_cervical_c-1', 'Brain_Frontal_Cortex_BA9', 'Brain_Anterior_cingulate_cortex_BA24']
+
+=== 2. IS THE ALLELE EFFECT TISSUE-SPECIFIC? (GTEx tracks only) ===
+GTEx tracks in the pilot: 54
+           locus  mean_effect  sd_across_tissues  max_abs  corr_with_tissue_level
+10:104211575:C:T     -0.00047            0.00021  0.00109                 0.03438
+ 11:66089389:A:G      0.00093            0.00022  0.00147                -0.39424
+ 11:86030015:A:G      0.00063            0.00033  0.00115                -0.19946
+ 15:78424545:T:A     -0.00049            0.00072  0.00226                -0.77556
+ 15:81475107:C:G     -0.00434            0.00501  0.01036                 0.31653
+ 19:50986092:C:T      0.00139            0.00101  0.00306                 0.53845
+ 1:100654908:A:T      0.00169            0.00036  0.00323                 0.19124
+ 1:150319892:T:C     -0.00007            0.00032  0.00067                -0.07823
+  1:43630981:T:C     -0.00035            0.00072  0.00212                 0.14146
+ 20:36946885:G:T      0.00153            0.00109  0.00557                -0.28408
+ 2:211228126:T:C      0.00081            0.00099  0.00303                -0.64724
+ 3:197342023:A:G     -0.00104            0.00050  0.00193                -0.44520
+ 4:171111930:A:T      0.00142            0.00234  0.00712                 0.38154
+ 4:184616172:G:C      0.00043            0.00037  0.00116                 0.03858
+ 4:186582411:C:T      0.00049            0.00075  0.00321                -0.05165
+ 6:167368913:A:G      0.00175            0.00133  0.00399                -0.09109
+ 6:170887229:A:G     -0.00054            0.00021  0.00107                 0.03173
+  6:32413051:A:G      0.00848            0.00155  0.01105                 0.31144
+  6:42972595:C:T      0.00019            0.00029  0.00083                 0.24546
+  6:89971413:T:A      0.00055            0.00106  0.00360                -0.21717
+
+median share of effect that is one shared shift (|mean| / (|mean| + SD across tissues)): 0.55
+near 1 = same shift in every tissue; near 0 = tissue-specific
