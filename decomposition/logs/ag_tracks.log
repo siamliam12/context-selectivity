@@ -1,0 +1,48 @@
+AlphaGenome polyA plus RNA-seq tracks, strand '.': 123 total, 54 with a GTEx tissue
+
+GTEx subtissues in our map: 41; matched: 41
+
+bone_marrow track: EFO:0002067 polyA plus RNA-seq (EFO:0002067)
+chosen because the other 30 groups use this assay, and the C3.3 K562 expression
+reference was built from ENCODE polyA-plus experiments. Borzoi's two bone_marrow
+tracks come from recount3 and their targets file does not state an assay.
+
+groups whose weights were renormalised: none
+
+groups: 31; rows: 42; distinct tracks: 42
+tracks used by more than one group: none
+
+saved decomposition/data/frozen/ag_track_map.csv
+                 subtissues  weight
+group                              
+adipose_tissue            2     1.0
+adrenal_gland             1     1.0
+bladder                   1     1.0
+blood                     2     1.0
+blood_vessel              2     1.0
+bone_marrow               1     1.0
+brain                     3     1.0
+breast                    1     1.0
+cervix_uteri              2     1.0
+colon                     2     1.0
+esophagus                 2     1.0
+fallopian_tube            1     1.0
+heart                     2     1.0
+kidney                    1     1.0
+liver                     1     1.0
+lung                      1     1.0
+muscle                    1     1.0
+nerve                     1     1.0
+ovary                     1     1.0
+pancreas                  1     1.0
+pituitary                 1     1.0
+prostate                  1     1.0
+salivary_gland            1     1.0
+skin                      3     1.0
+small_intestine           1     1.0
+spleen                    1     1.0
+stomach                   1     1.0
+testis                    1     1.0
+thyroid                   1     1.0
+uterus                    1     1.0
+vagina                    1     1.0

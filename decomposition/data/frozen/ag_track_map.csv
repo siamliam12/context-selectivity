@@ -1,0 +1,43 @@
+group,subtissue_v8,subtissue_v10,weight_original,weight,name,strand,Assay title,ontology_curie,biosample_name,gtex_tissue
+adipose_tissue,Adipose - Subcutaneous,Adipose_Subcutaneous,0.6666666666666666,0.6666666666666666,UBERON:0002190 gtex Adipose_Subcutaneous polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0002190,subcutaneous adipose tissue,Adipose_Subcutaneous
+adipose_tissue,Adipose - Visceral (Omentum),Adipose_Visceral_Omentum,0.3333333333333333,0.3333333333333333,UBERON:0010414 gtex Adipose_Visceral_Omentum polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0010414,omental fat pad,Adipose_Visceral_Omentum
+adrenal_gland,Adrenal Gland,Adrenal_Gland,1.0,1.0,UBERON:0002369 gtex Adrenal_Gland polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0002369,adrenal gland,Adrenal_Gland
+bladder,Bladder,Bladder,1.0,1.0,UBERON:0001255 gtex Bladder polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001255,urinary bladder,Bladder
+blood,Cells - EBV-transformed lymphocytes,Cells_EBV-transformed_lymphocytes,0.3333333333333333,0.3333333333333333,EFO:0000572 gtex Cells_EBV-transformed_lymphocytes polyA plus RNA-seq,.,polyA plus RNA-seq,EFO:0000572,lymphoblast,Cells_EBV-transformed_lymphocytes
+blood,Whole Blood,Whole_Blood,0.6666666666666666,0.6666666666666666,UBERON:0013756 gtex Whole_Blood polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0013756,venous blood,Whole_Blood
+blood_vessel,Artery - Aorta,Artery_Aorta,0.3333333333333333,0.3333333333333333,UBERON:0001496 gtex Artery_Aorta polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001496,ascending aorta,Artery_Aorta
+blood_vessel,Artery - Tibial,Artery_Tibial,0.6666666666666666,0.6666666666666666,UBERON:0007610 gtex Artery_Tibial polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0007610,tibial artery,Artery_Tibial
+bone_marrow,Cells - Leukemia cell line (CML),Cells_Leukemia_cell_line_CML,1.0,1.0,EFO:0002067 polyA plus RNA-seq,.,polyA plus RNA-seq,EFO:0002067,K562,
+brain,Brain - Amygdala,Brain_Amygdala,0.3333333333333333,0.3333333333333333,UBERON:0001876 gtex Brain_Amygdala polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001876,amygdala,Brain_Amygdala
+brain,Brain - Cerebellar Hemisphere,Brain_Cerebellar_Hemisphere,0.3333333333333333,0.3333333333333333,UBERON:0002245 gtex Brain_Cerebellar_Hemisphere polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0002245,cerebellar hemisphere,Brain_Cerebellar_Hemisphere
+brain,Brain - Cortex,Brain_Cortex,0.3333333333333333,0.3333333333333333,UBERON:0001870 gtex Brain_Cortex polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001870,frontal cortex,Brain_Cortex
+breast,Breast - Mammary Tissue,Breast_Mammary_Tissue,1.0,1.0,UBERON:0008367 gtex Breast_Mammary_Tissue polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0008367,breast epithelium,Breast_Mammary_Tissue
+cervix_uteri,Cervix - Ectocervix,Cervix_Ectocervix,0.3333333333333333,0.3333333333333333,UBERON:0012249 gtex Cervix_Ectocervix polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0012249,ectocervix,Cervix_Ectocervix
+cervix_uteri,Cervix - Endocervix,Cervix_Endocervix,0.6666666666666666,0.6666666666666666,UBERON:0000458 gtex Cervix_Endocervix polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0000458,endocervix,Cervix_Endocervix
+colon,Colon - Sigmoid,Colon_Sigmoid,0.6666666666666666,0.6666666666666666,UBERON:0001159 gtex Colon_Sigmoid polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001159,sigmoid colon,Colon_Sigmoid
+colon,Colon - Transverse,Colon_Transverse,0.3333333333333333,0.3333333333333333,UBERON:0001157 gtex Colon_Transverse polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001157,transverse colon,Colon_Transverse
+esophagus,Esophagus - Gastroesophageal Junction,Esophagus_Gastroesophageal_Junction,0.6666666666666666,0.6666666666666666,UBERON:0004550 gtex Esophagus_Gastroesophageal_Junction polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0004550,gastroesophageal sphincter,Esophagus_Gastroesophageal_Junction
+esophagus,Esophagus - Mucosa,Esophagus_Mucosa,0.3333333333333333,0.3333333333333333,UBERON:0006920 gtex Esophagus_Mucosa polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0006920,esophagus squamous epithelium,Esophagus_Mucosa
+fallopian_tube,Fallopian Tube,Fallopian_Tube,1.0,1.0,UBERON:0003889 gtex Fallopian_Tube polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0003889,fallopian tube,Fallopian_Tube
+heart,Heart - Atrial Appendage,Heart_Atrial_Appendage,0.3333333333333333,0.3333333333333333,UBERON:0006631 gtex Heart_Atrial_Appendage polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0006631,right atrium auricular region,Heart_Atrial_Appendage
+heart,Heart - Left Ventricle,Heart_Left_Ventricle,0.6666666666666666,0.6666666666666666,UBERON:0006566 gtex Heart_Left_Ventricle polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0006566,left ventricle myocardium,Heart_Left_Ventricle
+kidney,Kidney - Cortex,Kidney_Cortex,1.0,1.0,UBERON:0001225 gtex Kidney_Cortex polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001225,cortex of kidney,Kidney_Cortex
+liver,Liver,Liver,1.0,1.0,UBERON:0001114 gtex Liver polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001114,right lobe of liver,Liver
+lung,Lung,Lung,1.0,1.0,UBERON:0008952 gtex Lung polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0008952,upper lobe of left lung,Lung
+muscle,Muscle - Skeletal,Muscle_Skeletal,1.0,1.0,UBERON:0011907 gtex Muscle_Skeletal polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0011907,gastrocnemius medialis,Muscle_Skeletal
+nerve,Nerve - Tibial,Nerve_Tibial,1.0,1.0,UBERON:0001323 gtex Nerve_Tibial polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001323,tibial nerve,Nerve_Tibial
+ovary,Ovary,Ovary,1.0,1.0,UBERON:0000992 gtex Ovary polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0000992,ovary,Ovary
+pancreas,Pancreas,Pancreas,1.0,1.0,UBERON:0001150 gtex Pancreas polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001150,body of pancreas,Pancreas
+pituitary,Pituitary,Pituitary,1.0,1.0,UBERON:0000007 gtex Pituitary polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0000007,pituitary gland,Pituitary
+prostate,Prostate,Prostate,1.0,1.0,UBERON:0002367 gtex Prostate polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0002367,prostate gland,Prostate
+salivary_gland,Minor Salivary Gland,Minor_Salivary_Gland,1.0,1.0,UBERON:0006330 gtex Minor_Salivary_Gland polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0006330,anterior lingual gland,Minor_Salivary_Gland
+skin,Cells - Cultured fibroblasts,Cells_Cultured_fibroblasts,0.3333333333333333,0.3333333333333333,EFO:0002009 gtex Cells_Cultured_fibroblasts polyA plus RNA-seq,.,polyA plus RNA-seq,EFO:0002009,fibroblast derived cell line,Cells_Cultured_fibroblasts
+skin,Skin - Not Sun Exposed (Suprapubic),Skin_Not_Sun_Exposed_Suprapubic,0.3333333333333333,0.3333333333333333,UBERON:0036149 gtex Skin_Not_Sun_Exposed_Suprapubic polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0036149,suprapubic skin,Skin_Not_Sun_Exposed_Suprapubic
+skin,Skin - Sun Exposed (Lower leg),Skin_Sun_Exposed_Lower_leg,0.3333333333333333,0.3333333333333333,UBERON:0004264 gtex Skin_Sun_Exposed_Lower_leg polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0004264,lower leg skin,Skin_Sun_Exposed_Lower_leg
+small_intestine,Small Intestine - Terminal Ileum,Small_Intestine_Terminal_Ileum,1.0,1.0,UBERON:0001211 gtex Small_Intestine_Terminal_Ileum polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0001211,Peyer's patch,Small_Intestine_Terminal_Ileum
+spleen,Spleen,Spleen,1.0,1.0,UBERON:0002106 gtex Spleen polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0002106,spleen,Spleen
+stomach,Stomach,Stomach,1.0,1.0,UBERON:0000945 gtex Stomach polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0000945,stomach,Stomach
+testis,Testis,Testis,1.0,1.0,UBERON:0000473 gtex Testis polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0000473,testis,Testis
+thyroid,Thyroid,Thyroid,1.0,1.0,UBERON:0002046 gtex Thyroid polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0002046,thyroid gland,Thyroid
+uterus,Uterus,Uterus,1.0,1.0,UBERON:0000995 gtex Uterus polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0000995,uterus,Uterus
+vagina,Vagina,Vagina,1.0,1.0,UBERON:0000996 gtex Vagina polyA plus RNA-seq,.,polyA plus RNA-seq,UBERON:0000996,vagina,Vagina
