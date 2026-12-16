@@ -1,0 +1,98 @@
+same set: TRUE  identical order: FALSE 
+rows out of order: 0 
+
+Per column: its own correlation with the same tissue's raw effects,
+and the largest correlation it has with any tissue.
+                                tissue   own  best
+                  Adipose_Subcutaneous 0.943 0.943
+              Adipose_Visceral_Omentum 0.907 0.933
+                         Adrenal_Gland 0.905 0.905
+                          Artery_Aorta 0.929 0.929
+                       Artery_Coronary 0.869 0.922
+                         Artery_Tibial 0.941 0.941
+  Brain_Anterior_cingulate_cortex_BA24 0.811 0.869
+           Brain_Caudate_basal_ganglia 0.869 0.869
+           Brain_Cerebellar_Hemisphere 0.881 0.907
+                      Brain_Cerebellum 0.910 0.910
+                          Brain_Cortex 0.875 0.875
+              Brain_Frontal_Cortex_BA9 0.850 0.872
+                     Brain_Hippocampus 0.806 0.855
+                    Brain_Hypothalamus 0.803 0.853
+ Brain_Nucleus_accumbens_basal_ganglia 0.852 0.867
+           Brain_Putamen_basal_ganglia 0.837 0.867
+                 Breast_Mammary_Tissue 0.903 0.932
+     Cells_EBV-transformed_lymphocytes 0.906 0.906
+         Cells_Transformed_fibroblasts 0.938 0.938
+                         Colon_Sigmoid 0.886 0.925
+                      Colon_Transverse 0.909 0.909
+   Esophagus_Gastroesophageal_Junction 0.891 0.933
+                      Esophagus_Mucosa 0.942 0.942
+                  Esophagus_Muscularis 0.935 0.935
+                Heart_Atrial_Appendage 0.906 0.906
+                  Heart_Left_Ventricle 0.916 0.916
+                                 Liver 0.864 0.864
+                                  Lung 0.936 0.936
+                       Muscle_Skeletal 0.947 0.947
+                          Nerve_Tibial 0.946 0.946
+                                 Ovary 0.850 0.887
+                              Pancreas 0.920 0.920
+                             Pituitary 0.878 0.878
+                              Prostate 0.846 0.882
+       Skin_Not_Sun_Exposed_Suprapubic 0.920 0.937
+            Skin_Sun_Exposed_Lower_leg 0.940 0.940
+        Small_Intestine_Terminal_Ileum 0.822 0.897
+                                Spleen 0.887 0.887
+                               Stomach 0.907 0.907
+                                Testis 0.934 0.934
+                               Thyroid 0.951 0.951
+                                Uterus 0.793 0.898
+                                Vagina 0.795 0.880
+                           Whole_Blood 0.932 0.932
+                           best_is
+              Adipose_Subcutaneous
+              Adipose_Subcutaneous
+                     Adrenal_Gland
+                      Artery_Aorta
+                     Artery_Tibial
+                     Artery_Tibial
+                      Brain_Cortex
+       Brain_Caudate_basal_ganglia
+                  Brain_Cerebellum
+                  Brain_Cerebellum
+                      Brain_Cortex
+                      Brain_Cortex
+       Brain_Caudate_basal_ganglia
+                      Brain_Cortex
+       Brain_Caudate_basal_ganglia
+       Brain_Caudate_basal_ganglia
+              Adipose_Subcutaneous
+ Cells_EBV-transformed_lymphocytes
+     Cells_Transformed_fibroblasts
+              Esophagus_Muscularis
+                  Colon_Transverse
+              Esophagus_Muscularis
+                  Esophagus_Mucosa
+              Esophagus_Muscularis
+            Heart_Atrial_Appendage
+              Heart_Left_Ventricle
+                             Liver
+                              Lung
+                   Muscle_Skeletal
+                      Nerve_Tibial
+                      Nerve_Tibial
+                          Pancreas
+                         Pituitary
+              Esophagus_Muscularis
+        Skin_Sun_Exposed_Lower_leg
+        Skin_Sun_Exposed_Lower_leg
+                  Colon_Transverse
+                            Spleen
+                           Stomach
+                            Testis
+                           Thyroid
+              Esophagus_Muscularis
+                  Esophagus_Mucosa
+                       Whole_Blood
+
+lowest own correlation: 0.793 at Uterus 
+columns whose own correlation is below 0.8: 2 

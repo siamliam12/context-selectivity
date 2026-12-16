@@ -1,0 +1,157 @@
+posterior object: posterior.means, posterior.nulls, posterior.downs, posterior.ups, lfsr, marginal.var, post.weights 
+   posterior.means : 16069 x 44 
+   posterior.nulls : 16069 x 44 
+   posterior.downs : 16069 x 44 
+   posterior.ups : 16069 x 44 
+   lfsr : 16069 x 44 
+   marginal.var : 16069 x 44 
+   post.weights : 16069 x 1189 
+
+first row names:
+[1] "ENSG00000000419.8_20_49461813_G_C_b37" 
+[2] "ENSG00000000457.9_1_169695110_T_A_b37" 
+[3] "ENSG00000000460.12_1_169655079_G_A_b37"
+rows: 16069  unique genes: 16069 
+
+Z object: strong.b, strong.s, strong.z, random.b, random.s, random.z, random.test.b, random.test.s, random.test.z, vhat 
+strong.z: 16069 x 44 
+
+44 tissue names, in column order:
+ [1] "Adipose_Subcutaneous"                 
+ [2] "Adipose_Visceral_Omentum"             
+ [3] "Adrenal_Gland"                        
+ [4] "Artery_Aorta"                         
+ [5] "Artery_Coronary"                      
+ [6] "Artery_Tibial"                        
+ [7] "Brain_Anterior_cingulate_cortex_BA24" 
+ [8] "Brain_Caudate_basal_ganglia"          
+ [9] "Brain_Cerebellar_Hemisphere"          
+[10] "Brain_Cerebellum"                     
+[11] "Brain_Cortex"                         
+[12] "Brain_Frontal_Cortex_BA9"             
+[13] "Brain_Hippocampus"                    
+[14] "Brain_Hypothalamus"                   
+[15] "Brain_Nucleus_accumbens_basal_ganglia"
+[16] "Brain_Putamen_basal_ganglia"          
+[17] "Breast_Mammary_Tissue"                
+[18] "Cells_EBV-transformed_lymphocytes"    
+[19] "Cells_Transformed_fibroblasts"        
+[20] "Colon_Sigmoid"                        
+[21] "Colon_Transverse"                     
+[22] "Esophagus_Gastroesophageal_Junction"  
+[23] "Esophagus_Mucosa"                     
+[24] "Esophagus_Muscularis"                 
+[25] "Heart_Atrial_Appendage"               
+[26] "Heart_Left_Ventricle"                 
+[27] "Liver"                                
+[28] "Lung"                                 
+[29] "Muscle_Skeletal"                      
+[30] "Nerve_Tibial"                         
+[31] "Ovary"                                
+[32] "Pancreas"                             
+[33] "Pituitary"                            
+[34] "Prostate"                             
+[35] "Skin_Not_Sun_Exposed_Suprapubic"      
+[36] "Skin_Sun_Exposed_Lower_leg"           
+[37] "Small_Intestine_Terminal_Ileum"       
+[38] "Spleen"                               
+[39] "Stomach"                              
+[40] "Testis"                               
+[41] "Thyroid"                              
+[42] "Uterus"                               
+[43] "Vagina"                               
+[44] "Whole_Blood"                          
+
+row names match between the two files: FALSE 
+
+alltissueorder.txt:
+40
+27
+18
+44
+9
+10
+7
+12
+11
+13
+14
+16
+15
+8
+33
+29
+19
+32
+38
+23
+36
+35
+26
+25
+3
+41
+31
+37
+21
+39
+5
+6
+4
+28
+1
+2
+17
+30
+43
+34
+42
+20
+24
+22
+
+abbreviate.names.txt:
+"1" "Ad_Sub"
+"2" "Ad_Vi"
+"3" "Adrenal_Gland"
+"4" "Artery_Aorta"
+"5" "Artery_Coronary"
+"6" "Artery_Tibial"
+"7" "Brain_ACC"
+"8" "Brain_CBG"
+"9" "Brain_CH"
+"10" "Brain_Cerebellum"
+"11" "Brain_Cortex"
+"12" "Brain_FC"
+"13" "Brain_Hippocampus"
+"14" "Brain_Hypothalamus"
+"15" "Brain_NABG"
+"16" "Brain_PBG"
+"17" "Breast_MT"
+"18" "Cells_ETL"
+"19" "Cells_TF"
+"20" "Colon_Sigmoid"
+"21" "Colon_Transverse"
+"22" "Esophagus_GJ"
+"23" "Esophagus_Mucosa"
+"24" "Esophagus_MK"
+"25" "Heart_AA"
+"26" "Heart_LV"
+"27" "Liver"
+"28" "Lung"
+"29" "Muscle_Skeletal"
+"30" "Nerve_Tibial"
+"31" "Ovary"
+"32" "Pancreas"
+"33" "Pituitary"
+"34" "Prostate"
+"35" "Skin_NSES"
+"36" "Skin_SELL"
+"37" "Small_Intestine_TI"
+"38" "Spleen"
+"39" "Stomach"
+"40" "Testis"
+"41" "Thyroid"
+"42" "Uterus"
+"43" "Vagina"
+"44" "Whole_Blood"
