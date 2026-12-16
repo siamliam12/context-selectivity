@@ -1,0 +1,67 @@
+file: decomposition/data/interim/e2/out32/chunk_000/scores.h5
+   REF (100, 1, 6144, 89) float32
+   alt_allele (100,) |S1
+   chr (100,) |S4
+   percentiles (279,) float64
+   pos (100,) uint32
+   ref_allele (100,) |S1
+   snp (100,) |S13
+   target_ids (89,) |S31
+   target_labels (89,) |S19
+
+snps.py lines mentioning snp_stats, scores or the h5 writer:
+   72      sum_length = options.snp_stats == "SAD"
+  144      scores_out = initialize_output_h5(
+  146          options.snp_stats,
+  156              ref_preds, alt_preds, options.snp_stats, strand_transform
+  158          for snp_stat in options.snp_stats:
+  159              scores_out[snp_stat][si] = scores[snp_stat]
+  277                      write_snp(rp_snp, ap_snp, scores_out, si, options.snp_stats)
+  288      write_pct(scores_out, options.snp_stats)
+  410      scores_out = initialize_output_h5(
+  412          options.snp_stats,
+  422          scores = compute_scores(ref_preds, alt_preds, options.snp_stats)
+  423          for snp_stat in options.snp_stats:
+  426              snp_out.create_dataset(gene_id, data=scores[snp_stat], dtype="float16")
+  602  def compute_scores(ref_preds, alt_preds, snp_stats, strand_transform=None):
+  608          snp_stats [str]: List of SAD stats to compute.
+  648          scores[key] = score.astype("float16")
+  651      if "SUM" in snp_stats:
+  654      if "logSUM" in snp_stats:
+  657      if "logSED" in snp_stats:
+  660      if "sqrtSUM" in snp_stats:
+  665      if "SAX" in snp_stats:
+  675      if "D1" in snp_stats:
+  678      if "logD1" in snp_stats:
+  681      if "sqrtD1" in snp_stats:
+  686      if "D2" in snp_stats:
+  689      if "logD2" in snp_stats:
+  692      if "sqrtD2" in snp_stats:
+  696      if "JS" in snp_stats:
+  714      if "logJS" in snp_stats:
+  735      if "REF" in snp_stats:
+  739          scores["REF"] = ref_preds.astype("float16")
+  740      if "ALT" in snp_stats:
+  744          scores["ALT"] = alt_preds.astype("float16")
+  749  def initialize_output_h5(
+  751      snp_stats,
+  762          snp_stats [str]: List of SAD stats to compute.
+  777      scores_out.create_dataset("snp", data=snp_ids)
+  781      scores_out.create_dataset("chr", data=snp_chr)
+  785      scores_out.create_dataset("pos", data=snp_pos)
+  799      scores_out.create_dataset("ref_allele", data=snp_refs)
+  800      scores_out.create_dataset("alt_allele", data=snp_alts)
+  803      scores_out.create_dataset("target_ids", data=np.array(targets_df.identifier, "S"))
+  804      scores_out.create_dataset(
+  814          scores_out.create_dataset("gene", data=gene_ids)
+  817          for snp_stat in snp_stats:
+  819                  scores_out.create_dataset(
+  825                  scores_out.create_dataset(
+  929  def write_pct(scores_out, snp_stats):
+  934          snp_stats [str]: List of SAD stats to compute.
+  944      scores_out.create_dataset("percentiles", data=percentiles)
+  946      for snp_stat in snp_stats:
+  955              scores_out.create_dataset(snp_stat_pct, data=sad_pct, dtype="float16")
+  958  def write_snp(ref_preds_sum, alt_preds_sum, scores_out, si, snp_stats):
+  967          snp_stats [str]: List of SAD stats to compute.
+  971      if "SAD" in snp_stats:

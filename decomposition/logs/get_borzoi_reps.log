@@ -1,0 +1,23 @@
+local f0: 744112468 bytes
+  remote f0: seqnn-share/borzoi/f0/model0_best.h5 744112468
+  remote f0: seqnn-share/borzoi/f0/model1_best.h5 705639408
+
+f1: ['model0_best.h5', 'model1_best.h5']
+  downloading model0_best.h5 (744,112,468 bytes)
+  saved decomposition/data/raw/borzoi/f1/model0_best.h5, sha256 5a466733c13eea73...
+  downloading model1_best.h5 (705,639,408 bytes)
+  saved decomposition/data/raw/borzoi/f1/model1_best.h5, sha256 143414a347e56060...
+
+f2: ['model0_best.h5', 'model1_best.h5']
+  downloading model0_best.h5 (744,112,468 bytes)
+  saved decomposition/data/raw/borzoi/f2/model0_best.h5, sha256 d3e17869f1e94a87...
+  downloading model1_best.h5 (705,639,408 bytes)
+  saved decomposition/data/raw/borzoi/f2/model1_best.h5, sha256 84ca98ad9c47e99a...
+
+f3: ['model0_best.h5', 'model1_best.h5']
+  downloading model0_best.h5 (744,112,468 bytes)
+  saved decomposition/data/raw/borzoi/f3/model0_best.h5, sha256 1fccf87fabcc8cc0...
+  downloading model1_best.h5 (705,639,408 bytes)
+  saved decomposition/data/raw/borzoi/f3/model1_best.h5, sha256 b3c0885027ed408b...
+
+done
